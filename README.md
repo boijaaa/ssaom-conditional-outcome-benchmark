@@ -59,7 +59,7 @@ The original large wording effect did not generalize uniformly. Correct intermed
 
 ## Extension: rule-pull
 
-A separate 384-question follow-up, outside the nine frozen configurations and their counts, crosses which side is written as the exception with rule order and A/B position. Qwen3 4B leaned toward the exception under direct (+0.20) and negated (+0.42) rules, in all 12 themes each time. Ministral 3 8B made no errors on direct rules and leaned toward the first-listed rule on negated ones (+0.22). See [extensions/rule-pull](extensions/rule-pull/README.md) for the full table and limitations.
+A separate 384-question follow-up, outside the nine frozen configurations and their counts, crosses which side is written as the exception with rule order and A/B position. Qwen3 4B leaned toward the exception under direct (+0.20) and negated (+0.42) rules, in all 12 themes each time. Its negated-rule accuracy was near chance overall (198/384), and it also leaned toward the action that brings no reply (+0.30, cause not isolated). Ministral 3 8B made no errors on direct rules and leaned toward the first-listed rule on negated ones (+0.22). See [extensions/rule-pull](extensions/rule-pull/README.md) for the full table and limitations.
 
 ## Limitations and intended use
 

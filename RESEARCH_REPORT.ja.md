@@ -61,7 +61,9 @@ Ministralでは22/93件、Qwenでは3/96件で結果選択を誤った。
 
 ## 終了判断
 
-今後は実測を増やさず、ベンチマークの文書化・配布を優先する。
+v1.0.0としては実測を増やさず、ベンチマークの文書化・配布を優先する。
+公開後の追加実験 rule-pull は別枠で、本報告の9構成と件数には含まない
+（[extensions/rule-pull](extensions/rule-pull/README.md)）。
 研究報告書英語版 RESEARCH_REPORT.md、集計 consolidated_results.json、
 各版の詳細結果 results/、実験プロトコルを利用できる。
 v1.0.0 は [GitHub](https://github.com/boijaaa/ssaom-conditional-outcome-benchmark) と
