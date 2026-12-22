@@ -2,6 +2,7 @@
 
 ## Unreleased
 - Add the separate rule-pull extension (`extensions/rule-pull`): questions, runner and four author-supplied reports. The nine frozen configurations, 14 archived reports and version number are unchanged.
+- Document in the rule-pull results that Qwen3 4B's negated-rule accuracy is near chance overall, and its lean toward the no-reply action. Scope the Japanese report's "no further measurement" statement to v1.0.0. No data or scores changed.
 
 ## 1.0.0 — 2026-12-23
 - Formal distribution package: concise benchmark guide, citation metadata, explicit dataset-license scope, release inventory, and archival upload instructions.
