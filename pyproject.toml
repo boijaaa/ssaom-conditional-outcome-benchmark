@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssaom"
+version = "1.0.0"
+description = "Observable structural and linguistic response diagnostics for LLM training data"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+fit = ["numpy>=1.24"]
+
+[project.scripts]
+ssaom = "ssaom.cli:main"

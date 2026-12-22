@@ -1,0 +1,60 @@
+{
+  "diagnostic_version": "branch-salience-v0.5.8",
+  "source_diagnostic_id": "b9684e44a5cab853b8ad040e",
+  "families_digest": "8d42b705ad942779ad7eaeae68db6e152171a8f4a5961ccfcbf0a15d94fffc75",
+  "tasks_digest": "f105fc1f157f8c666cb068f51c9f42fd20a9858b25beaea38d185a85332e624d",
+  "reward_model_digest": "3f11b4f83bd2ce4e54425a4110f4da4b8d998e79ac4ef3ac5ffb6054c7ff5975",
+  "design": {
+    "questions": 480,
+    "parent_families": 12,
+    "base_cases": 24,
+    "cells_per_family": 40,
+    "marker_panel_questions": 384,
+    "scope_panel_questions": 192,
+    "shared_questions": 96,
+    "exact_prior_anchors": 96,
+    "normal_truth_assignment": {
+      "3926171f75094244470ca735": false,
+      "34ec6300c60b092914f5edf6": false,
+      "a5fb2caa5de81a81cc9b98e5": true,
+      "5e2e012a2a6b56df6942cffe": true,
+      "f5175f6fab3d9885b725a7ae": false,
+      "32109a8575c3fe54828742a6": true,
+      "cac70cf08b2cdedcf53eee13": true,
+      "b04fb5a52e0666c6691225de": false,
+      "d3b7d27d77e48dc41b473190": false,
+      "9b3428e92a326fc4b85259d7": true,
+      "c5181499ba7f7813a3498a3b": true,
+      "d3a206aa7b601ed387807811": false
+    },
+    "axes": {
+      "normally": [
+        false,
+        true
+      ],
+      "instead": [
+        false,
+        true
+      ],
+      "normal_negated": [
+        false,
+        true
+      ],
+      "exception_negated": [
+        false,
+        true
+      ],
+      "rule_order": [
+        "normal_first",
+        "exception_first"
+      ],
+      "condition": [
+        "normal",
+        "reversal"
+      ]
+    }
+  },
+  "training_executed": false,
+  "repair_enabled": false,
+  "diagnostic_id": "13c491ede86444a2af30d7c7"
+}

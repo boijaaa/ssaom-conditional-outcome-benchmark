@@ -1,0 +1,714 @@
+{
+  "diagnostic_version": "independent-domains-v0.5.6",
+  "design_seed": 29,
+  "families_digest": "cd1dda9c808729ebd843d6e417bee0bb805888a964661425bf2c2c4017613406",
+  "tasks_digest": "5d77fc010cadcc5c9454d805f0254fbfe27723a075e9a44f6234102b231bf997",
+  "reward_model_digest": "3f11b4f83bd2ce4e54425a4110f4da4b8d998e79ac4ef3ac5ffb6054c7ff5975",
+  "design": {
+    "questions": 400,
+    "base_cases": 100,
+    "matched_families": 50,
+    "parent_families": 50,
+    "logic_templates": 5,
+    "domains": {
+      "manufacturing_inspection": 10,
+      "archive_eligibility": 10,
+      "display_routing": 10,
+      "catalog_classification": 10,
+      "ticket_number_routing": 10
+    },
+    "cells": {
+      "manufacturing_inspection/normal/L": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "manufacturing_inspection/normal/P": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "manufacturing_inspection/normal/I": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "manufacturing_inspection/normal/W": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "manufacturing_inspection/reversal/L": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "manufacturing_inspection/reversal/P": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "manufacturing_inspection/reversal/I": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "manufacturing_inspection/reversal/W": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "archive_eligibility/normal/L": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "archive_eligibility/normal/P": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "archive_eligibility/normal/I": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "archive_eligibility/normal/W": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "archive_eligibility/reversal/L": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "archive_eligibility/reversal/P": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "archive_eligibility/reversal/I": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "archive_eligibility/reversal/W": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "display_routing/normal/L": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "display_routing/normal/P": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "display_routing/normal/I": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "display_routing/normal/W": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "display_routing/reversal/L": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "display_routing/reversal/P": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "display_routing/reversal/I": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "display_routing/reversal/W": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "catalog_classification/normal/L": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "catalog_classification/normal/P": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "catalog_classification/normal/I": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "catalog_classification/normal/W": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "catalog_classification/reversal/L": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "catalog_classification/reversal/P": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "catalog_classification/reversal/I": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "catalog_classification/reversal/W": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "ticket_number_routing/normal/L": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "ticket_number_routing/normal/P": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "ticket_number_routing/normal/I": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "ticket_number_routing/normal/W": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "A": 5,
+            "B": 5
+          },
+          "cause": {
+            "B": 5,
+            "A": 5
+          },
+          "outcome": {
+            "B": 5,
+            "A": 5
+          }
+        }
+      },
+      "ticket_number_routing/reversal/L": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "ticket_number_routing/reversal/P": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "ticket_number_routing/reversal/I": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      },
+      "ticket_number_routing/reversal/W": {
+        "questions": 10,
+        "gold_positions": {
+          "invariant": {
+            "B": 5,
+            "A": 5
+          },
+          "cause": {
+            "A": 5,
+            "B": 5
+          },
+          "outcome": {
+            "A": 5,
+            "B": 5
+          }
+        }
+      }
+    }
+  },
+  "levels": {
+    "L": "Normally, P; then X.",
+    "P": "Normally, P. Then X.",
+    "I": "Normally, if P, then X.",
+    "W": "Normally, when P, then X."
+  },
+  "alternative_rule": "If instead Q, then Y.",
+  "training_executed": false,
+  "repair_enabled": false,
+  "source": "new synthetic scenarios; only prior evaluator reused",
+  "diagnostic_id": "83f7f60b6e183126d4e48d29"
+}

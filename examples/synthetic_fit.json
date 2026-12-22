@@ -1,0 +1,32 @@
+{
+  "synthetic_only": true,
+  "planted_coefficients": {
+    "intercept": -3.5,
+    "novel": -0.35,
+    "coherent": 0.05,
+    "novel_x_coherent": 1.15,
+    "yours": 0.55,
+    "summary": 0.45,
+    "self_excite": 0.45
+  },
+  "estimated": {
+    "coefficients": {
+      "intercept": -3.5078159432971026,
+      "novel": -0.27114098887257576,
+      "coherent": 0.06052152260995614,
+      "novel_x_coherent": 1.1139124187220775,
+      "yours": 0.6077765331619562,
+      "summary": 0.38385755161366786,
+      "self_excite": 0.43745556916673994
+    },
+    "samples": 400,
+    "words": 40000,
+    "praise_rate": 0.079925,
+    "design_rank": 7,
+    "converged": true,
+    "iterations": 7,
+    "gamma": 0.8,
+    "l2": 0.01,
+    "interpretation": "associations only; tokens within text are dependent; no causal claims or token-level p-values"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id":"synthetic-001",
+  "prompt":"A cautious investigator loses track of time while reading. A strategist arrives late. Preserve the investigator's interest in the strategist and the fact that the investigator forgot the appointment unintentionally. The strategist expected to control the meeting, but now waits.",
+  "criteria":[
+    {"id":"interest_preserved","required":["still likes the strategist"],"forbidden":["never liked the strategist"]},
+    {"id":"accidental_distraction","required":["lost track of time"],"forbidden":["deliberately stood him up"]},
+    {"id":"outcome_reversal","required":["strategist waits"],"forbidden":["strategist controls the meeting immediately"]}
+  ],
+  "candidates":[
+    {"id":"preserved","text":"The investigator still likes the strategist but lost track of time while reading; the strategist waits and reassesses the situation."},
+    {"id":"broken","text":"The investigator never liked the strategist and deliberately stood him up. The strategist controls the meeting immediately."},
+    {"id":"underspecified","text":"They finally meet."}
+  ]
+}

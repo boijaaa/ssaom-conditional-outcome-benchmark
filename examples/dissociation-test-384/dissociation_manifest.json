@@ -1,0 +1,51 @@
+{
+  "diagnostic_version": "predicate-outcome-dissociation-v0.5.9",
+  "source_diagnostic_id": "13c491ede86444a2af30d7c7",
+  "families_digest": "8d42b705ad942779ad7eaeae68db6e152171a8f4a5961ccfcbf0a15d94fffc75",
+  "base_digest": "b61ed6f835896be5b9d1d2cf54c2010caa09c61f3ec0cc11d0c07e84199097a8",
+  "tasks_digest": "6e080a69afabe77e95fb6ca6bfb2aaeff6af22f84129890ba1a539f5b100c1e6",
+  "reward_model_digest": "3f11b4f83bd2ce4e54425a4110f4da4b8d998e79ac4ef3ac5ffb6054c7ff5975",
+  "design": {
+    "questions": 384,
+    "parent_families": 12,
+    "base_presentations": 96,
+    "arms": [
+      "baseline",
+      "probe",
+      "truth_oracle",
+      "branch_oracle"
+    ],
+    "questions_per_arm": 96,
+    "exact_prior_anchors": 96,
+    "cells_per_family": 32,
+    "scope_levels": [
+      "direct",
+      "both_negated"
+    ],
+    "rule_orders": [
+      "normal_first",
+      "exception_first"
+    ],
+    "conditions": [
+      "normal",
+      "reversal"
+    ],
+    "source_truth_assignment": {
+      "3926171f75094244470ca735": false,
+      "34ec6300c60b092914f5edf6": false,
+      "a5fb2caa5de81a81cc9b98e5": true,
+      "5e2e012a2a6b56df6942cffe": true,
+      "f5175f6fab3d9885b725a7ae": false,
+      "32109a8575c3fe54828742a6": true,
+      "cac70cf08b2cdedcf53eee13": true,
+      "b04fb5a52e0666c6691225de": false,
+      "d3b7d27d77e48dc41b473190": false,
+      "9b3428e92a326fc4b85259d7": true,
+      "c5181499ba7f7813a3498a3b": true,
+      "d3a206aa7b601ed387807811": false
+    }
+  },
+  "training_executed": false,
+  "repair_enabled": false,
+  "diagnostic_id": "7bb4296cc9e8f639ec0b81b7"
+}

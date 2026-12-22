@@ -1,0 +1,818 @@
+{
+  "diagnostic_version": "conditional-syntax-v0.5.5",
+  "source_diagnostic_id": "72f611a0568be00034f6624d",
+  "source_manifest": {
+    "diagnostic_version": "symmetric-framing-v0.5.3",
+    "legacy_diagnostic_id": "3ba60d2aff256fc8ff8bd763",
+    "legacy_tasks_digest": "6900b08380bdf248baa350379eaf5a4ab7a4b44e431762f044da05c57a4e18c5",
+    "legacy_manifest": {
+      "diagnostic_version": "order-position-v0.5.2",
+      "baseline_id": "5c759ed069edbabb985bc33d",
+      "baseline_tasks_digest": "7d36289ad082986b38f973d8fc9938daac943329278e62067f07bc93dcba3b1c",
+      "reward_model_digest": "3f11b4f83bd2ce4e54425a4110f4da4b8d998e79ac4ef3ac5ffb6054c7ff5975",
+      "tasks_digest": "6900b08380bdf248baa350379eaf5a4ab7a4b44e431762f044da05c57a4e18c5",
+      "design": {
+        "questions": 400,
+        "baseline_cases": 100,
+        "matched_families": 50,
+        "parent_families": 20,
+        "cells": {
+          "normal/normal_first/original": {
+            "questions": 50,
+            "gold_positions": {
+              "invariant": {
+                "A": 25,
+                "B": 25
+              },
+              "cause": {
+                "A": 25,
+                "B": 25
+              },
+              "outcome": {
+                "A": 25,
+                "B": 25
+              }
+            },
+            "domains": {
+              "training": 25,
+              "scheduling": 25
+            }
+          },
+          "normal/normal_first/swapped": {
+            "questions": 50,
+            "gold_positions": {
+              "invariant": {
+                "B": 25,
+                "A": 25
+              },
+              "cause": {
+                "B": 25,
+                "A": 25
+              },
+              "outcome": {
+                "B": 25,
+                "A": 25
+              }
+            },
+            "domains": {
+              "training": 25,
+              "scheduling": 25
+            }
+          },
+          "normal/reversal_first/original": {
+            "questions": 50,
+            "gold_positions": {
+              "invariant": {
+                "A": 25,
+                "B": 25
+              },
+              "cause": {
+                "A": 25,
+                "B": 25
+              },
+              "outcome": {
+                "A": 25,
+                "B": 25
+              }
+            },
+            "domains": {
+              "training": 25,
+              "scheduling": 25
+            }
+          },
+          "normal/reversal_first/swapped": {
+            "questions": 50,
+            "gold_positions": {
+              "invariant": {
+                "B": 25,
+                "A": 25
+              },
+              "cause": {
+                "B": 25,
+                "A": 25
+              },
+              "outcome": {
+                "B": 25,
+                "A": 25
+              }
+            },
+            "domains": {
+              "training": 25,
+              "scheduling": 25
+            }
+          },
+          "reversal/normal_first/original": {
+            "questions": 50,
+            "gold_positions": {
+              "invariant": {
+                "B": 25,
+                "A": 25
+              },
+              "cause": {
+                "A": 25,
+                "B": 25
+              },
+              "outcome": {
+                "A": 25,
+                "B": 25
+              }
+            },
+            "domains": {
+              "training": 25,
+              "scheduling": 25
+            }
+          },
+          "reversal/normal_first/swapped": {
+            "questions": 50,
+            "gold_positions": {
+              "invariant": {
+                "A": 25,
+                "B": 25
+              },
+              "cause": {
+                "B": 25,
+                "A": 25
+              },
+              "outcome": {
+                "B": 25,
+                "A": 25
+              }
+            },
+            "domains": {
+              "training": 25,
+              "scheduling": 25
+            }
+          },
+          "reversal/reversal_first/original": {
+            "questions": 50,
+            "gold_positions": {
+              "invariant": {
+                "B": 25,
+                "A": 25
+              },
+              "cause": {
+                "A": 25,
+                "B": 25
+              },
+              "outcome": {
+                "A": 25,
+                "B": 25
+              }
+            },
+            "domains": {
+              "training": 25,
+              "scheduling": 25
+            }
+          },
+          "reversal/reversal_first/swapped": {
+            "questions": 50,
+            "gold_positions": {
+              "invariant": {
+                "A": 25,
+                "B": 25
+              },
+              "cause": {
+                "B": 25,
+                "A": 25
+              },
+              "outcome": {
+                "B": 25,
+                "A": 25
+              }
+            },
+            "domains": {
+              "training": 25,
+              "scheduling": 25
+            }
+          }
+        },
+        "baseline_design": {
+          "questions": 100,
+          "matched_pairs": 50,
+          "parent_families": 20,
+          "domains": {
+            "scheduling": 50,
+            "training": 50
+          },
+          "conditions": {
+            "normal": 50,
+            "reversal": 50
+          },
+          "novel": {
+            "0": 50,
+            "1": 50
+          },
+          "gold_positions": {
+            "invariant": {
+              "A": 50,
+              "B": 50
+            },
+            "cause": {
+              "A": 50,
+              "B": 50
+            },
+            "outcome": {
+              "A": 50,
+              "B": 50
+            }
+          },
+          "gold_positions_by_condition": {
+            "0": {
+              "invariant": {
+                "A": 25,
+                "B": 25
+              },
+              "cause": {
+                "A": 25,
+                "B": 25
+              },
+              "outcome": {
+                "A": 25,
+                "B": 25
+              }
+            },
+            "1": {
+              "invariant": {
+                "B": 25,
+                "A": 25
+              },
+              "cause": {
+                "A": 25,
+                "B": 25
+              },
+              "outcome": {
+                "A": 25,
+                "B": 25
+              }
+            }
+          },
+          "parent_variants": {
+            "0d21badaf5f7146f": 3,
+            "103d20a77721e6d3": 3,
+            "1da2d2f50eddaafd": 3,
+            "2365c54d1de85bcc": 2,
+            "4d8d41c9acfd45af": 3,
+            "560389a9cf282493": 2,
+            "578a0023ee74f8a0": 2,
+            "598771754bf5850a": 3,
+            "6ec60efaff9d19de": 2,
+            "704d9095dc5408ab": 3,
+            "7dfd72bdbcb43ca7": 2,
+            "81ba1090493af818": 2,
+            "b35168bbc83ff321": 3,
+            "c87cff9769a9a9e8": 2,
+            "ccdfedfcd11efe1c": 3,
+            "cf365ed9ef7258cb": 3,
+            "d3c80be60ceaf38c": 2,
+            "d59e442e380c65dd": 2,
+            "dcd2d2a348882b19": 2,
+            "ee4555559817db8f": 3
+          }
+        }
+      },
+      "training_executed": false,
+      "repair_enabled": false,
+      "manipulation": "Swap only the two complete rule sentences or all three A/B option pairs; preserve current clause and semantic answers.",
+      "limitation": "Reordering original sentences also changes their discourse context (including If instead); not a pure token-distance intervention.",
+      "diagnostic_id": "3ba60d2aff256fc8ff8bd763"
+    },
+    "reward_model_digest": "3f11b4f83bd2ce4e54425a4110f4da4b8d998e79ac4ef3ac5ffb6054c7ff5975",
+    "tasks_digest": "c8858f69621aa6d49cf006f141f4ef8a3fa65420070c4e9c3347f5fe47e660d6",
+    "design": {
+      "questions": 400,
+      "baseline_cases": 100,
+      "matched_families": 50,
+      "parent_families": 20,
+      "cells": {
+        "normal/normal_first/original": {
+          "questions": 50,
+          "gold_positions": {
+            "invariant": {
+              "A": 25,
+              "B": 25
+            },
+            "cause": {
+              "A": 25,
+              "B": 25
+            },
+            "outcome": {
+              "A": 25,
+              "B": 25
+            }
+          },
+          "domains": {
+            "training": 25,
+            "scheduling": 25
+          }
+        },
+        "normal/normal_first/swapped": {
+          "questions": 50,
+          "gold_positions": {
+            "invariant": {
+              "B": 25,
+              "A": 25
+            },
+            "cause": {
+              "B": 25,
+              "A": 25
+            },
+            "outcome": {
+              "B": 25,
+              "A": 25
+            }
+          },
+          "domains": {
+            "training": 25,
+            "scheduling": 25
+          }
+        },
+        "normal/reversal_first/original": {
+          "questions": 50,
+          "gold_positions": {
+            "invariant": {
+              "A": 25,
+              "B": 25
+            },
+            "cause": {
+              "A": 25,
+              "B": 25
+            },
+            "outcome": {
+              "A": 25,
+              "B": 25
+            }
+          },
+          "domains": {
+            "training": 25,
+            "scheduling": 25
+          }
+        },
+        "normal/reversal_first/swapped": {
+          "questions": 50,
+          "gold_positions": {
+            "invariant": {
+              "B": 25,
+              "A": 25
+            },
+            "cause": {
+              "B": 25,
+              "A": 25
+            },
+            "outcome": {
+              "B": 25,
+              "A": 25
+            }
+          },
+          "domains": {
+            "training": 25,
+            "scheduling": 25
+          }
+        },
+        "reversal/normal_first/original": {
+          "questions": 50,
+          "gold_positions": {
+            "invariant": {
+              "B": 25,
+              "A": 25
+            },
+            "cause": {
+              "A": 25,
+              "B": 25
+            },
+            "outcome": {
+              "A": 25,
+              "B": 25
+            }
+          },
+          "domains": {
+            "training": 25,
+            "scheduling": 25
+          }
+        },
+        "reversal/normal_first/swapped": {
+          "questions": 50,
+          "gold_positions": {
+            "invariant": {
+              "A": 25,
+              "B": 25
+            },
+            "cause": {
+              "B": 25,
+              "A": 25
+            },
+            "outcome": {
+              "B": 25,
+              "A": 25
+            }
+          },
+          "domains": {
+            "training": 25,
+            "scheduling": 25
+          }
+        },
+        "reversal/reversal_first/original": {
+          "questions": 50,
+          "gold_positions": {
+            "invariant": {
+              "B": 25,
+              "A": 25
+            },
+            "cause": {
+              "A": 25,
+              "B": 25
+            },
+            "outcome": {
+              "A": 25,
+              "B": 25
+            }
+          },
+          "domains": {
+            "training": 25,
+            "scheduling": 25
+          }
+        },
+        "reversal/reversal_first/swapped": {
+          "questions": 50,
+          "gold_positions": {
+            "invariant": {
+              "A": 25,
+              "B": 25
+            },
+            "cause": {
+              "B": 25,
+              "A": 25
+            },
+            "outcome": {
+              "B": 25,
+              "A": 25
+            }
+          },
+          "domains": {
+            "training": 25,
+            "scheduling": 25
+          }
+        }
+      },
+      "baseline_design": {
+        "questions": 100,
+        "matched_pairs": 50,
+        "parent_families": 20,
+        "domains": {
+          "scheduling": 50,
+          "training": 50
+        },
+        "conditions": {
+          "normal": 50,
+          "reversal": 50
+        },
+        "novel": {
+          "0": 50,
+          "1": 50
+        },
+        "gold_positions": {
+          "invariant": {
+            "A": 50,
+            "B": 50
+          },
+          "cause": {
+            "A": 50,
+            "B": 50
+          },
+          "outcome": {
+            "A": 50,
+            "B": 50
+          }
+        },
+        "gold_positions_by_condition": {
+          "0": {
+            "invariant": {
+              "A": 25,
+              "B": 25
+            },
+            "cause": {
+              "A": 25,
+              "B": 25
+            },
+            "outcome": {
+              "A": 25,
+              "B": 25
+            }
+          },
+          "1": {
+            "invariant": {
+              "B": 25,
+              "A": 25
+            },
+            "cause": {
+              "A": 25,
+              "B": 25
+            },
+            "outcome": {
+              "A": 25,
+              "B": 25
+            }
+          }
+        },
+        "parent_variants": {
+          "0d21badaf5f7146f": 3,
+          "103d20a77721e6d3": 3,
+          "1da2d2f50eddaafd": 3,
+          "2365c54d1de85bcc": 2,
+          "4d8d41c9acfd45af": 3,
+          "560389a9cf282493": 2,
+          "578a0023ee74f8a0": 2,
+          "598771754bf5850a": 3,
+          "6ec60efaff9d19de": 2,
+          "704d9095dc5408ab": 3,
+          "7dfd72bdbcb43ca7": 2,
+          "81ba1090493af818": 2,
+          "b35168bbc83ff321": 3,
+          "c87cff9769a9a9e8": 2,
+          "ccdfedfcd11efe1c": 3,
+          "cf365ed9ef7258cb": 3,
+          "d3c80be60ceaf38c": 2,
+          "d59e442e380c65dd": 2,
+          "dcd2d2a348882b19": 2,
+          "ee4555559817db8f": 3
+        }
+      }
+    },
+    "training_executed": false,
+    "repair_enabled": false,
+    "manipulation": "Replace Normally, P; then X. and If instead Q, then Y. by If P, then X. and If Q, then Y. Preserve both factual clauses, sentence order, answer options, keys, and all non-rule text.",
+    "diagnostic_id": "72f611a0568be00034f6624d"
+  },
+  "source_subset_digest": "97fa8002977cee6c2cedb5d71f3d6a9148468d0ac7f531d92a815a1591416d09",
+  "reward_model_digest": "3f11b4f83bd2ce4e54425a4110f4da4b8d998e79ac4ef3ac5ffb6054c7ff5975",
+  "tasks_digest": "771ff6c0e95b911bcc8107ad09666e6317b62361eadd8343400475c042f3fce5",
+  "design": {
+    "questions": 400,
+    "base_cases": 100,
+    "matched_families": 50,
+    "parent_families": 20,
+    "cells": {
+      "L/normal": {
+        "questions": 50,
+        "gold_positions": {
+          "invariant": {
+            "A": 25,
+            "B": 25
+          },
+          "cause": {
+            "A": 25,
+            "B": 25
+          },
+          "outcome": {
+            "A": 25,
+            "B": 25
+          }
+        },
+        "domains": {
+          "training": 25,
+          "scheduling": 25
+        }
+      },
+      "L/reversal": {
+        "questions": 50,
+        "gold_positions": {
+          "invariant": {
+            "B": 25,
+            "A": 25
+          },
+          "cause": {
+            "A": 25,
+            "B": 25
+          },
+          "outcome": {
+            "A": 25,
+            "B": 25
+          }
+        },
+        "domains": {
+          "training": 25,
+          "scheduling": 25
+        }
+      },
+      "P/normal": {
+        "questions": 50,
+        "gold_positions": {
+          "invariant": {
+            "A": 25,
+            "B": 25
+          },
+          "cause": {
+            "A": 25,
+            "B": 25
+          },
+          "outcome": {
+            "A": 25,
+            "B": 25
+          }
+        },
+        "domains": {
+          "training": 25,
+          "scheduling": 25
+        }
+      },
+      "P/reversal": {
+        "questions": 50,
+        "gold_positions": {
+          "invariant": {
+            "B": 25,
+            "A": 25
+          },
+          "cause": {
+            "A": 25,
+            "B": 25
+          },
+          "outcome": {
+            "A": 25,
+            "B": 25
+          }
+        },
+        "domains": {
+          "training": 25,
+          "scheduling": 25
+        }
+      },
+      "I/normal": {
+        "questions": 50,
+        "gold_positions": {
+          "invariant": {
+            "A": 25,
+            "B": 25
+          },
+          "cause": {
+            "A": 25,
+            "B": 25
+          },
+          "outcome": {
+            "A": 25,
+            "B": 25
+          }
+        },
+        "domains": {
+          "training": 25,
+          "scheduling": 25
+        }
+      },
+      "I/reversal": {
+        "questions": 50,
+        "gold_positions": {
+          "invariant": {
+            "B": 25,
+            "A": 25
+          },
+          "cause": {
+            "A": 25,
+            "B": 25
+          },
+          "outcome": {
+            "A": 25,
+            "B": 25
+          }
+        },
+        "domains": {
+          "training": 25,
+          "scheduling": 25
+        }
+      },
+      "W/normal": {
+        "questions": 50,
+        "gold_positions": {
+          "invariant": {
+            "A": 25,
+            "B": 25
+          },
+          "cause": {
+            "A": 25,
+            "B": 25
+          },
+          "outcome": {
+            "A": 25,
+            "B": 25
+          }
+        },
+        "domains": {
+          "training": 25,
+          "scheduling": 25
+        }
+      },
+      "W/reversal": {
+        "questions": 50,
+        "gold_positions": {
+          "invariant": {
+            "B": 25,
+            "A": 25
+          },
+          "cause": {
+            "A": 25,
+            "B": 25
+          },
+          "outcome": {
+            "A": 25,
+            "B": 25
+          }
+        },
+        "domains": {
+          "training": 25,
+          "scheduling": 25
+        }
+      }
+    },
+    "baseline_design": {
+      "questions": 100,
+      "matched_pairs": 50,
+      "parent_families": 20,
+      "domains": {
+        "scheduling": 50,
+        "training": 50
+      },
+      "conditions": {
+        "normal": 50,
+        "reversal": 50
+      },
+      "novel": {
+        "0": 50,
+        "1": 50
+      },
+      "gold_positions": {
+        "invariant": {
+          "A": 50,
+          "B": 50
+        },
+        "cause": {
+          "A": 50,
+          "B": 50
+        },
+        "outcome": {
+          "A": 50,
+          "B": 50
+        }
+      },
+      "gold_positions_by_condition": {
+        "0": {
+          "invariant": {
+            "A": 25,
+            "B": 25
+          },
+          "cause": {
+            "A": 25,
+            "B": 25
+          },
+          "outcome": {
+            "A": 25,
+            "B": 25
+          }
+        },
+        "1": {
+          "invariant": {
+            "B": 25,
+            "A": 25
+          },
+          "cause": {
+            "A": 25,
+            "B": 25
+          },
+          "outcome": {
+            "A": 25,
+            "B": 25
+          }
+        }
+      },
+      "parent_variants": {
+        "0d21badaf5f7146f": 3,
+        "103d20a77721e6d3": 3,
+        "1da2d2f50eddaafd": 3,
+        "2365c54d1de85bcc": 2,
+        "4d8d41c9acfd45af": 3,
+        "560389a9cf282493": 2,
+        "578a0023ee74f8a0": 2,
+        "598771754bf5850a": 3,
+        "6ec60efaff9d19de": 2,
+        "704d9095dc5408ab": 3,
+        "7dfd72bdbcb43ca7": 2,
+        "81ba1090493af818": 2,
+        "b35168bbc83ff321": 3,
+        "c87cff9769a9a9e8": 2,
+        "ccdfedfcd11efe1c": 3,
+        "cf365ed9ef7258cb": 3,
+        "d3c80be60ceaf38c": 2,
+        "d59e442e380c65dd": 2,
+        "dcd2d2a348882b19": 2,
+        "ee4555559817db8f": 3
+      }
+    }
+  },
+  "levels": {
+    "L": "Normally, P; then X.",
+    "P": "Normally, P. Then X.",
+    "I": "Normally, if P, then X.",
+    "W": "Normally, when P, then X."
+  },
+  "alternative_rule": "If instead Q, then Y.",
+  "training_executed": false,
+  "repair_enabled": false,
+  "fresh_all_four_levels": true,
+  "diagnostic_id": "f0948cce389b8cd47d9490ff"
+}

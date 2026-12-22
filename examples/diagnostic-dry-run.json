@@ -1,0 +1,18 @@
+{
+  "diagnostic_id": "3ba60d2aff256fc8ff8bd763",
+  "reward_model_digest": "3f11b4f83bd2ce4e54425a4110f4da4b8d998e79ac4ef3ac5ffb6054c7ff5975",
+  "model_name": "ministral-3:8b",
+  "seed": 17,
+  "tasks": 400,
+  "schedule_digest": "69abb4b5551b942d3604b5ed028e941d4da3eb2876b75ed32590a589d5388996",
+  "settings": {
+    "temperature": 0.0,
+    "num_ctx": 4096,
+    "num_predict": 128,
+    "think": "default"
+  },
+  "generation_seed_policy": "same baseline-task seed within all four variants",
+  "training_executed": false,
+  "repair_enabled": false,
+  "dry_run": true
+}

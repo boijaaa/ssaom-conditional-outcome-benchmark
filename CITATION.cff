@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the SSAOM Conditional Outcome Benchmark when using this release."
+title: "SSAOM Conditional Outcome Benchmark"
+type: software
+authors:
+  - name: "SSAOM project"
+version: "1.0.0"
+date-released: 2026-12-23
+keywords:
+  - LLM evaluation
+  - conditional reasoning
+  - benchmark
+  - structural salience

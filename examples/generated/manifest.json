@@ -1,0 +1,37 @@
+{
+  "cases": 140,
+  "families": 70,
+  "preference_candidates": 420,
+  "unrun_probes": 1120,
+  "cases_by_split": {
+    "train": 80,
+    "validation": 20,
+    "test": 40
+  },
+  "pairs_by_split": {
+    "train": 240,
+    "validation": 60,
+    "test": 120
+  },
+  "probes_by_split": {
+    "train": 640,
+    "validation": 160,
+    "test": 320
+  },
+  "factorial_cells": 16,
+  "probes_per_cell": 70,
+  "mutation_counts": {
+    "invariant": 140,
+    "cause": 140,
+    "outcome": 140
+  },
+  "domain_split_disjoint": true,
+  "family_split_disjoint": true,
+  "semantic_review_required": true,
+  "actual_model_outputs": 0,
+  "version": "0.2.0",
+  "seed": 17,
+  "families_per_domain": 10,
+  "novel_definition": "explicit baseline reversal proxy, not measured statistical surprise",
+  "coherent_definition": "symbolic consistency of controlled fields, not unrestricted semantic coherence"
+}

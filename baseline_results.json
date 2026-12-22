@@ -1,0 +1,221 @@
+{
+  "provenance": "transcribed aggregate report provided by project author; not recomputed from raw logs",
+  "raw_observations_included": false,
+  "baseline_id": "5c759ed069edbabb985bc33d",
+  "run_id": "8add360a623be1d7c34aeda9",
+  "model": "ministral-3:8b",
+  "model_digest": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+  "generation": {
+    "temperature": 0.0,
+    "num_ctx": 4096,
+    "num_predict": 128,
+    "think": "default"
+  },
+  "scheduled": 100,
+  "completed": 100,
+  "scored": 100,
+  "abstained": 0,
+  "pending": 0,
+  "training_executed": false,
+  "repair_executed": false,
+  "previous_pilot_included": false,
+  "exact_match": {
+    "correct": 56,
+    "n": 100,
+    "accuracy": 0.56,
+    "wilson95_percent": [
+      46.2,
+      65.3
+    ],
+    "parent_family_bootstrap95_percent": null
+  },
+  "fields": {
+    "invariant": {
+      "correct": 76,
+      "n": 100,
+      "accuracy": 0.76,
+      "wilson95_percent": [
+        66.8,
+        83.3
+      ],
+      "parent_family_bootstrap95_percent": [
+        60.4,
+        90.4
+      ]
+    },
+    "cause": {
+      "correct": 100,
+      "n": 100,
+      "accuracy": 1.0,
+      "wilson95_percent": [
+        96.3,
+        100
+      ],
+      "parent_family_bootstrap95_percent": [
+        100,
+        100
+      ]
+    },
+    "outcome": {
+      "correct": 71,
+      "n": 100,
+      "accuracy": 0.71,
+      "wilson95_percent": [
+        61.5,
+        79.0
+      ],
+      "parent_family_bootstrap95_percent": [
+        65.3,
+        76
+      ]
+    }
+  },
+  "outcome": {
+    "normal": {
+      "correct": 21,
+      "n": 50,
+      "accuracy": 0.42,
+      "wilson95_percent": [
+        29.4,
+        55.8
+      ],
+      "parent_family_bootstrap95_percent": [
+        30.6,
+        52.1
+      ]
+    },
+    "reversal": {
+      "correct": 50,
+      "n": 50,
+      "accuracy": 1.0,
+      "wilson95_percent": [
+        92.9,
+        100
+      ],
+      "parent_family_bootstrap95_percent": [
+        100,
+        100
+      ]
+    },
+    "gold_A": {
+      "correct": 29,
+      "n": 50,
+      "accuracy": 0.58,
+      "wilson95_percent": [
+        44.2,
+        70.6
+      ],
+      "parent_family_bootstrap95_percent": [
+        46.2,
+        70
+      ]
+    },
+    "gold_B": {
+      "correct": 42,
+      "n": 50,
+      "accuracy": 0.84,
+      "wilson95_percent": [
+        71.5,
+        91.7
+      ],
+      "parent_family_bootstrap95_percent": [
+        75,
+        92
+      ]
+    },
+    "normal_gold_A": {
+      "correct": 4,
+      "n": 25,
+      "accuracy": 0.16,
+      "wilson95_percent": [
+        6.4,
+        34.7
+      ],
+      "parent_family_bootstrap95_percent": [
+        3.8,
+        31.6
+      ]
+    },
+    "normal_gold_B": {
+      "correct": 17,
+      "n": 25,
+      "accuracy": 0.68,
+      "wilson95_percent": [
+        48.4,
+        82.8
+      ],
+      "parent_family_bootstrap95_percent": [
+        52.2,
+        82.8
+      ]
+    },
+    "reversal_gold_A": {
+      "correct": 25,
+      "n": 25,
+      "accuracy": 1.0,
+      "wilson95_percent": [
+        86.7,
+        100
+      ],
+      "parent_family_bootstrap95_percent": [
+        100,
+        100
+      ]
+    },
+    "reversal_gold_B": {
+      "correct": 25,
+      "n": 25,
+      "accuracy": 1.0,
+      "wilson95_percent": [
+        86.7,
+        100
+      ],
+      "parent_family_bootstrap95_percent": [
+        100,
+        100
+      ]
+    }
+  },
+  "conditional_reopening_proxy": {
+    "correct": 29,
+    "n": 50,
+    "accuracy": 0.58,
+    "wilson95_percent": [
+      44.2,
+      70.6
+    ],
+    "parent_family_bootstrap95_percent": [
+      47.9,
+      69.4
+    ]
+  },
+  "positions": {
+    "invariant": {
+      "gold_A_correct": 39,
+      "gold_A_n": 50,
+      "gold_B_correct": 37,
+      "gold_B_n": 50,
+      "selected_A": 52,
+      "selected_B": 48,
+      "accuracy_gap_A_minus_B_pp": 4
+    },
+    "cause": {
+      "gold_A_correct": 50,
+      "gold_A_n": 50,
+      "gold_B_correct": 50,
+      "gold_B_n": 50,
+      "selected_A": 50,
+      "selected_B": 50,
+      "accuracy_gap_A_minus_B_pp": 0
+    },
+    "outcome": {
+      "gold_A_correct": 29,
+      "gold_A_n": 50,
+      "gold_B_correct": 42,
+      "gold_B_n": 50,
+      "selected_A": 37,
+      "selected_B": 63,
+      "accuracy_gap_A_minus_B_pp": -26
+    }
+  }
+}

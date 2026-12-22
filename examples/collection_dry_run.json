@@ -1,0 +1,21 @@
+{
+  "kind": "probes",
+  "split": "train",
+  "families": 1,
+  "repeats": 1,
+  "sampling_seed": 17,
+  "requested_model": "qwen3:4b-instruct-2507-q4_K_M",
+  "generation": {
+    "temperature": 0.7,
+    "num_predict": 256,
+    "num_ctx": 4096,
+    "think": "default"
+  },
+  "jobs": 16,
+  "schedule_digest": "479dbd702677d00c7f38497d721ee9fb6ec3e102d378dd077a840c70caebc671",
+  "dry_run": true,
+  "family_ids": [
+    "4a1d3e5ff3dbcb1f"
+  ],
+  "max_new_this_call": 1
+}

@@ -1,0 +1,17 @@
+{
+  "reward_model_digest": "3f11b4f83bd2ce4e54425a4110f4da4b8d998e79ac4ef3ac5ffb6054c7ff5975",
+  "split": "test",
+  "families": 50,
+  "model_name": "ministral-3:8b",
+  "settings": {
+    "temperature": 0.0,
+    "num_predict": 128,
+    "num_ctx": 4096,
+    "think": "default"
+  },
+  "seed": 17,
+  "tasks": 100,
+  "task_digest": "fecb8979dcaffdb36e135334b5b75e3a2e5697efb95598aee94da1dbc2641218",
+  "baseline_id": "5c759ed069edbabb985bc33d",
+  "dry_run": true
+}

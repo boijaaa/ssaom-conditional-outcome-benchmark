@@ -1,0 +1,25 @@
+{
+  "model_type": "structured_pairwise_reward_v1",
+  "training_source": "synthetic_symbolic_single_field_conflicts",
+  "features": [
+    "invariant",
+    "cause",
+    "outcome"
+  ],
+  "l2": 1.0,
+  "raw_weights": {
+    "invariant": 3.183453464105855,
+    "cause": 3.183453464105855,
+    "outcome": 3.183453464105855
+  },
+  "normalized_weights": {
+    "invariant": 0.33333333333333337,
+    "cause": 0.33333333333333337,
+    "outcome": 0.33333333333333337
+  },
+  "training_pairs": 240,
+  "training_families": 40,
+  "uses_observed_text_preferences": false,
+  "neural_llm_trained": false,
+  "digest": "3f11b4f83bd2ce4e54425a4110f4da4b8d998e79ac4ef3ac5ffb6054c7ff5975"
+}

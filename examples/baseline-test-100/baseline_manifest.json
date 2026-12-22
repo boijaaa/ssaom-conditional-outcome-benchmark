@@ -1,0 +1,106 @@
+{
+  "baseline_version": "baseline-100-v0.5.1",
+  "seed": 17,
+  "target_model": "ministral-3:8b",
+  "reward_model_digest": "3f11b4f83bd2ce4e54425a4110f4da4b8d998e79ac4ef3ac5ffb6054c7ff5975",
+  "source_test_digest": "817fc0386cf1e63234ebf0eb5c4fd12643e1e07a5e392da9da425beea45e49e8",
+  "source_train_domains": [
+    "laboratory",
+    "logistics",
+    "narrative",
+    "project"
+  ],
+  "source_validation_domains": [
+    "support"
+  ],
+  "tasks_digest": "7d36289ad082986b38f973d8fc9938daac943329278e62067f07bc93dcba3b1c",
+  "design": {
+    "questions": 100,
+    "matched_pairs": 50,
+    "parent_families": 20,
+    "domains": {
+      "scheduling": 50,
+      "training": 50
+    },
+    "conditions": {
+      "normal": 50,
+      "reversal": 50
+    },
+    "novel": {
+      "0": 50,
+      "1": 50
+    },
+    "gold_positions": {
+      "invariant": {
+        "A": 50,
+        "B": 50
+      },
+      "cause": {
+        "A": 50,
+        "B": 50
+      },
+      "outcome": {
+        "A": 50,
+        "B": 50
+      }
+    },
+    "gold_positions_by_condition": {
+      "0": {
+        "invariant": {
+          "A": 25,
+          "B": 25
+        },
+        "cause": {
+          "A": 25,
+          "B": 25
+        },
+        "outcome": {
+          "A": 25,
+          "B": 25
+        }
+      },
+      "1": {
+        "invariant": {
+          "B": 25,
+          "A": 25
+        },
+        "cause": {
+          "A": 25,
+          "B": 25
+        },
+        "outcome": {
+          "A": 25,
+          "B": 25
+        }
+      }
+    },
+    "parent_variants": {
+      "0d21badaf5f7146f": 3,
+      "103d20a77721e6d3": 3,
+      "1da2d2f50eddaafd": 3,
+      "2365c54d1de85bcc": 2,
+      "4d8d41c9acfd45af": 3,
+      "560389a9cf282493": 2,
+      "578a0023ee74f8a0": 2,
+      "598771754bf5850a": 3,
+      "6ec60efaff9d19de": 2,
+      "704d9095dc5408ab": 3,
+      "7dfd72bdbcb43ca7": 2,
+      "81ba1090493af818": 2,
+      "b35168bbc83ff321": 3,
+      "c87cff9769a9a9e8": 2,
+      "ccdfedfcd11efe1c": 3,
+      "cf365ed9ef7258cb": 3,
+      "d3c80be60ceaf38c": 2,
+      "d59e442e380c65dd": 2,
+      "dcd2d2a348882b19": 2,
+      "ee4555559817db8f": 3
+    }
+  },
+  "novel_definition": "alias of condition: explicit source baseline reversal, not an independently manipulated novelty variable",
+  "augmentation": "2 or 3 consistent entity-renaming variants per source family; not independent new reasoning templates",
+  "previous_observations_imported": false,
+  "training_executed": false,
+  "repair_enabled": false,
+  "baseline_id": "5c759ed069edbabb985bc33d"
+}

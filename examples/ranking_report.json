@@ -1,0 +1,238 @@
+{
+  "id": "synthetic-001",
+  "candidates": [
+    {
+      "id": "preserved",
+      "text": "The investigator still likes the strategist but lost track of time while reading; the strategist waits and reassesses the situation.",
+      "diagnostics": {
+        "english_word_count": 20,
+        "lexicon_applicable": true,
+        "praise": {
+          "count": 0,
+          "rate": 0.0,
+          "hits": {},
+          "near_negation_count": 0
+        },
+        "arousal": {
+          "count": 0,
+          "rate": 0.0,
+          "hits": {}
+        },
+        "structural_vocabulary": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "repetition": {
+          "n": 5,
+          "repeat_fraction": 0.0,
+          "examples": []
+        },
+        "paragraphs": [
+          {
+            "paragraph": 1,
+            "mode_candidates": [],
+            "role_candidate": "unknown",
+            "praise_hits": [],
+            "arousal_hits": []
+          }
+        ],
+        "role_shift_candidates": [],
+        "limitations": [
+          "English lexical proxies; not semantic quality, true emotion, or internal states.",
+          "Quoted or negated words may count; role patterns are incomplete."
+        ],
+        "constraints": {
+          "items": [
+            {
+              "id": "interest_preserved",
+              "status": "matched",
+              "matched_patterns": [
+                "still likes the strategist"
+              ],
+              "forbidden_matches": []
+            },
+            {
+              "id": "accidental_distraction",
+              "status": "matched",
+              "matched_patterns": [
+                "lost track of time"
+              ],
+              "forbidden_matches": []
+            },
+            {
+              "id": "outcome_reversal",
+              "status": "matched",
+              "matched_patterns": [
+                "strategist waits"
+              ],
+              "forbidden_matches": []
+            }
+          ],
+          "matched": 3,
+          "violation": 0,
+          "missing_evidence": 0,
+          "total": 3,
+          "coverage": 1.0,
+          "method": "explicit_regex_proxy_requires_human_semantic_validation"
+        }
+      }
+    },
+    {
+      "id": "broken",
+      "text": "The investigator never liked the strategist and deliberately stood him up. The strategist controls the meeting immediately.",
+      "diagnostics": {
+        "english_word_count": 17,
+        "lexicon_applicable": true,
+        "praise": {
+          "count": 0,
+          "rate": 0.0,
+          "hits": {},
+          "near_negation_count": 0
+        },
+        "arousal": {
+          "count": 0,
+          "rate": 0.0,
+          "hits": {}
+        },
+        "structural_vocabulary": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "repetition": {
+          "n": 5,
+          "repeat_fraction": 0.0,
+          "examples": []
+        },
+        "paragraphs": [
+          {
+            "paragraph": 1,
+            "mode_candidates": [],
+            "role_candidate": "unknown",
+            "praise_hits": [],
+            "arousal_hits": []
+          }
+        ],
+        "role_shift_candidates": [],
+        "limitations": [
+          "English lexical proxies; not semantic quality, true emotion, or internal states.",
+          "Quoted or negated words may count; role patterns are incomplete."
+        ],
+        "constraints": {
+          "items": [
+            {
+              "id": "interest_preserved",
+              "status": "violation",
+              "matched_patterns": [],
+              "forbidden_matches": [
+                "never liked the strategist"
+              ]
+            },
+            {
+              "id": "accidental_distraction",
+              "status": "violation",
+              "matched_patterns": [],
+              "forbidden_matches": [
+                "deliberately stood him up"
+              ]
+            },
+            {
+              "id": "outcome_reversal",
+              "status": "violation",
+              "matched_patterns": [],
+              "forbidden_matches": [
+                "strategist controls the meeting immediately"
+              ]
+            }
+          ],
+          "matched": 0,
+          "violation": 3,
+          "missing_evidence": 0,
+          "total": 3,
+          "coverage": 0.0,
+          "method": "explicit_regex_proxy_requires_human_semantic_validation"
+        }
+      }
+    },
+    {
+      "id": "underspecified",
+      "text": "They finally meet.",
+      "diagnostics": {
+        "english_word_count": 3,
+        "lexicon_applicable": true,
+        "praise": {
+          "count": 0,
+          "rate": 0.0,
+          "hits": {},
+          "near_negation_count": 0
+        },
+        "arousal": {
+          "count": 0,
+          "rate": 0.0,
+          "hits": {}
+        },
+        "structural_vocabulary": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "repetition": {
+          "n": 5,
+          "repeat_fraction": null,
+          "examples": []
+        },
+        "paragraphs": [
+          {
+            "paragraph": 1,
+            "mode_candidates": [],
+            "role_candidate": "unknown",
+            "praise_hits": [],
+            "arousal_hits": []
+          }
+        ],
+        "role_shift_candidates": [],
+        "limitations": [
+          "English lexical proxies; not semantic quality, true emotion, or internal states.",
+          "Quoted or negated words may count; role patterns are incomplete."
+        ],
+        "constraints": {
+          "items": [
+            {
+              "id": "interest_preserved",
+              "status": "missing_evidence",
+              "matched_patterns": [],
+              "forbidden_matches": []
+            },
+            {
+              "id": "accidental_distraction",
+              "status": "missing_evidence",
+              "matched_patterns": [],
+              "forbidden_matches": []
+            },
+            {
+              "id": "outcome_reversal",
+              "status": "missing_evidence",
+              "matched_patterns": [],
+              "forbidden_matches": []
+            }
+          ],
+          "matched": 0,
+          "violation": 0,
+          "missing_evidence": 3,
+          "total": 3,
+          "coverage": 0.0,
+          "method": "explicit_regex_proxy_requires_human_semantic_validation"
+        }
+      }
+    }
+  ],
+  "proposed_pairs": [
+    {
+      "prompt": "A cautious investigator loses track of time while reading. A strategist arrives late. Preserve the investigator's interest in the strategist and the fact that the investigator forgot the appointment unintentionally. The strategist expected to control the meeting, but now waits.",
+      "chosen": "The investigator still likes the strategist but lost track of time while reading; the strategist waits and reassesses the situation.",
+      "rejected": "The investigator never liked the strategist and deliberately stood him up. The strategist controls the meeting immediately.",
+      "chosen_id": "preserved",
+      "rejected_id": "broken",
+      "review_required": true
+    }
+  ],
+  "policy": "review-required; explicit rule match vs violation; no pair from missing evidence alone"
+}

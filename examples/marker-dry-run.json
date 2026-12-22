@@ -1,0 +1,22 @@
+{
+  "diagnostic_id": "519942626c77a147455b046f",
+  "reward_model_digest": "3f11b4f83bd2ce4e54425a4110f4da4b8d998e79ac4ef3ac5ffb6054c7ff5975",
+  "model_name": "ministral-3:8b",
+  "seed": 17,
+  "tasks": 1200,
+  "schedule_digest": "a6526c881b5d857527e72df24f5a3f68b1694bb6e2d2a2705f605bb061f2ecc1",
+  "settings": {
+    "temperature": 0.0,
+    "num_ctx": 4096,
+    "num_predict": 128,
+    "think": "default"
+  },
+  "generation_seed_policy": "same baseline-task seed across all marker/order/position variants",
+  "training_executed": false,
+  "repair_enabled": false,
+  "pilot_tasks": 300,
+  "schedule_policy": "shuffle fixed original presentation cohort first, then remaining presentations",
+  "dry_run": true,
+  "scope": "pilot",
+  "scope_scheduled": 300
+}

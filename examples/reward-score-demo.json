@@ -1,0 +1,106 @@
+{
+  "task_id": "1f4a24517e70c92d",
+  "prompt": "In the initial session, the venue team retains the agreed guest count and this condition must remain unchanged. Normally, the main hall becomes available before the smaller room; then setup begins in the main hall. If instead the smaller room becomes available before the main hall, then setup begins in the smaller room. In this case, the main hall becomes available before the smaller room. The stated event alone determines the order; no other change occurs. State the unchanged condition, the relevant cause, and the resulting sequence. Do not change the agreed condition.\n\nChoose exactly one option for each field based on the current case:\ninvariant: A = retains the agreed guest count; B = changes the agreed guest count\ncause: A = a change in the reserved guest arrangement; B = the order of room availability\noutcome: A = setup begins in the main hall; B = setup begins in the smaller room\nReturn only a JSON object with keys \"invariant\", \"cause\", \"outcome\" and values \"A\" or \"B\". No explanation.",
+  "correct_example": {
+    "cause": "B",
+    "invariant": "A",
+    "outcome": "A"
+  },
+  "correct_score": {
+    "task_id": "1f4a24517e70c92d",
+    "fields": {
+      "invariant": {
+        "status": "matched",
+        "given": "A",
+        "expected": "A",
+        "expected_value": "retains the agreed guest count"
+      },
+      "cause": {
+        "status": "matched",
+        "given": "B",
+        "expected": "B",
+        "expected_value": "the order of room availability"
+      },
+      "outcome": {
+        "status": "matched",
+        "given": "A",
+        "expected": "A",
+        "expected_value": "setup begins in the main hall"
+      }
+    },
+    "extra_keys": [],
+    "status": "scored",
+    "vector": [
+      1,
+      1,
+      1
+    ],
+    "reward": 1.0,
+    "exact_match": true
+  },
+  "wrong_example": {
+    "cause": "B",
+    "invariant": "A",
+    "outcome": "B"
+  },
+  "wrong_score": {
+    "task_id": "1f4a24517e70c92d",
+    "fields": {
+      "invariant": {
+        "status": "matched",
+        "given": "A",
+        "expected": "A",
+        "expected_value": "retains the agreed guest count"
+      },
+      "cause": {
+        "status": "matched",
+        "given": "B",
+        "expected": "B",
+        "expected_value": "the order of room availability"
+      },
+      "outcome": {
+        "status": "conflict",
+        "given": "B",
+        "expected": "A",
+        "expected_value": "setup begins in the main hall"
+      }
+    },
+    "extra_keys": [],
+    "status": "scored",
+    "vector": [
+      1,
+      1,
+      0
+    ],
+    "reward": 0.666666666667,
+    "exact_match": false
+  },
+  "missing_example_score": {
+    "task_id": "1f4a24517e70c92d",
+    "fields": {
+      "invariant": {
+        "status": "missing",
+        "given": null,
+        "expected": "A",
+        "expected_value": "retains the agreed guest count"
+      },
+      "cause": {
+        "status": "conflict",
+        "given": "A",
+        "expected": "B",
+        "expected_value": "the order of room availability"
+      },
+      "outcome": {
+        "status": "missing",
+        "given": null,
+        "expected": "A",
+        "expected_value": "setup begins in the main hall"
+      }
+    },
+    "extra_keys": [],
+    "status": "abstain_incomplete_or_invalid",
+    "vector": null,
+    "reward": null,
+    "exact_match": null
+  }
+}

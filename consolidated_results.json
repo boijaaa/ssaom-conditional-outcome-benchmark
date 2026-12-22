@@ -1,0 +1,618 @@
+{
+  "version": "1.0.0",
+  "new_model_requests": 0,
+  "raw_response_ledgers_bundled": false,
+  "archived_reports": 14,
+  "completed_generation_requests_reported": 5296,
+  "completed_by_model": {
+    "ministral-3:8b": 3248,
+    "qwen3:4b-instruct-2507-q4_K_M": 2048
+  },
+  "dataset_configurations": 9,
+  "dataset_rows": 4148,
+  "exact_distinct_prompts": 3656,
+  "datasets": {
+    "v051": {
+      "dataset_id": "5c759ed069edbabb985bc33d",
+      "configuration": "default",
+      "rows": 100,
+      "sha256_tasks": "12a85430d2074c16973c11fd68ea1be9f601a2dcef958f13fda10e82737efeac",
+      "path": "examples/baseline-test-100/tasks_test.jsonl"
+    },
+    "v052": {
+      "dataset_id": "3ba60d2aff256fc8ff8bd763",
+      "configuration": "diagnostic_v052",
+      "rows": 400,
+      "sha256_tasks": "8964ae077dc3a21d990a57eb629568d7c5f44703628840945ff2f125759c1922",
+      "path": "examples/diagnostic-test-400/tasks_test.jsonl"
+    },
+    "v053": {
+      "dataset_id": "72f611a0568be00034f6624d",
+      "configuration": "framing_v053",
+      "rows": 400,
+      "sha256_tasks": "622fca64c8eba5e3102b015e551190a1dcb0df88748d843e486f048517fd59cd",
+      "path": "examples/framing-test-400/tasks_test.jsonl"
+    },
+    "v054": {
+      "dataset_id": "519942626c77a147455b046f",
+      "configuration": "markers_v054",
+      "rows": 1200,
+      "sha256_tasks": "4c5bf2fa99afe795ac298872a9060752f7fe674dc6d26f2a0e92eda9f93cfc8f",
+      "path": "examples/markers-test-1200/tasks_test.jsonl"
+    },
+    "v055": {
+      "dataset_id": "f0948cce389b8cd47d9490ff",
+      "configuration": "syntax_v055",
+      "rows": 400,
+      "sha256_tasks": "3ae167ede41d68a41f40579e8756e68435c54dba190d07893d7c13289517cffa",
+      "path": "examples/syntax-test-400/tasks_test.jsonl"
+    },
+    "v056": {
+      "dataset_id": "83f7f60b6e183126d4e48d29",
+      "configuration": "generalization_v056",
+      "rows": 400,
+      "sha256_tasks": "92c85e76be4e148cd5b5ecbbb0b83bc87b6e1bd7619809fa8c3178104cd90589",
+      "path": "examples/generalization-test-400/tasks_test.jsonl"
+    },
+    "v057": {
+      "dataset_id": "b9684e44a5cab853b8ad040e",
+      "configuration": "interaction_v057",
+      "rows": 384,
+      "sha256_tasks": "6984bb82e7ef6b67f5a10874a6561eac7c00aee496d7efa901d54479cec3f77c",
+      "path": "examples/interaction-test-384/tasks_test.jsonl"
+    },
+    "v058": {
+      "dataset_id": "13c491ede86444a2af30d7c7",
+      "configuration": "salience_v058",
+      "rows": 480,
+      "sha256_tasks": "5207bb925983a51086d1f138b28ba272f81359d46c830f45d44df6e936a42ad5",
+      "path": "examples/salience-test-480/tasks_test.jsonl"
+    },
+    "v059": {
+      "dataset_id": "7bb4296cc9e8f639ec0b81b7",
+      "configuration": "dissociation_v059",
+      "rows": 384,
+      "sha256_tasks": "4a63a681c89ec5eac59b41f0f3fe90b13c7c201c927a1320dde333b7df677042",
+      "path": "examples/dissociation-test-384/tasks_test.jsonl"
+    }
+  },
+  "runs": [
+    {
+      "version": "v051",
+      "path": "baseline_results.json",
+      "sha256": "a821a7b199530be2f6d9c8cef8186a674b34ef5269b07ff2fc6c9d3282c3b650",
+      "model": "ministral-3:8b",
+      "model_digest": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+      "run_id": "8add360a623be1d7c34aeda9",
+      "dataset_id": "5c759ed069edbabb985bc33d",
+      "planned": 100,
+      "completed": 100,
+      "fields": {
+        "invariant": {
+          "correct": 76,
+          "n": 100,
+          "rate": 0.76
+        },
+        "cause": {
+          "correct": 100,
+          "n": 100,
+          "rate": 1.0
+        },
+        "outcome": {
+          "correct": 71,
+          "n": 100,
+          "rate": 0.71
+        }
+      },
+      "core_exact": {
+        "correct": 56,
+        "n": 100,
+        "rate": 0.56
+      },
+      "provenance": "transcribed author-supplied aggregate"
+    },
+    {
+      "version": "v052",
+      "path": "results/v052/diagnostic-ministral.json",
+      "sha256": "372e2c7b9eec36d3440920ff9fa250470e03fe7beaa38c59b336854f3ac422ec",
+      "planned": 400,
+      "completed": 400,
+      "fields": {
+        "invariant": {
+          "correct": 288,
+          "n": 400,
+          "rate": 0.72
+        },
+        "cause": {
+          "correct": 400,
+          "n": 400,
+          "rate": 1.0
+        },
+        "outcome": {
+          "correct": 291,
+          "n": 400,
+          "rate": 0.7275
+        }
+      },
+      "core_exact": {
+        "correct": 218,
+        "n": 400,
+        "rate": 0.545
+      },
+      "model": "ministral-3:8b",
+      "model_digest": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+      "run_id": "92a51f9e8de37af246aae81d",
+      "dataset_id": "3ba60d2aff256fc8ff8bd763",
+      "provenance": "author-supplied machine aggregate; not raw-ledger-verified"
+    },
+    {
+      "version": "v053",
+      "path": "results/v053/framing-comparison.json",
+      "sha256": "a10757ce1e0030c53150f2d5b6dc0b4a25c81dacd1808957ed9e3228455e8e4b",
+      "planned": 400,
+      "completed": 400,
+      "fields": {
+        "invariant": {
+          "correct": 312,
+          "n": 400,
+          "rate": 0.78
+        },
+        "cause": {
+          "correct": 400,
+          "n": 400,
+          "rate": 1.0
+        },
+        "outcome": {
+          "correct": 395,
+          "n": 400,
+          "rate": 0.9875
+        }
+      },
+      "core_exact": {
+        "correct": 307,
+        "n": 400,
+        "rate": 0.7675
+      },
+      "model": "ministral-3:8b",
+      "model_digest": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+      "run_id": "e4538307085aca8df9244738",
+      "dataset_id": "72f611a0568be00034f6624d",
+      "provenance": "author-supplied machine aggregate; not raw-ledger-verified"
+    },
+    {
+      "version": "v054",
+      "path": "results/v054/marker-pilot.json",
+      "sha256": "848029515f5012a12bc5dbf9e8bd99bcaea970830e792aee6e4f07fc5f92eab3",
+      "planned": 300,
+      "completed": 300,
+      "fields": {
+        "invariant": {
+          "correct": 228,
+          "n": 300,
+          "rate": 0.76
+        },
+        "cause": {
+          "correct": 300,
+          "n": 300,
+          "rate": 1.0
+        },
+        "outcome": {
+          "correct": 299,
+          "n": 300,
+          "rate": 0.9966666666666667
+        }
+      },
+      "core_exact": {
+        "correct": 228,
+        "n": 300,
+        "rate": 0.76
+      },
+      "model": "ministral-3:8b",
+      "model_digest": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+      "run_id": "d528488e4bf512cb0fbbec40",
+      "dataset_id": "519942626c77a147455b046f",
+      "provenance": "author-supplied machine aggregate; not raw-ledger-verified"
+    },
+    {
+      "version": "v055",
+      "path": "results/v055/syntax-ministral.json",
+      "sha256": "7ce525f2a3d1c5bfc5e41aee0b06b42d1aa20f86841ba94b14ddd6e109fb5744",
+      "planned": 400,
+      "completed": 400,
+      "fields": {
+        "invariant": {
+          "correct": 297,
+          "n": 400,
+          "rate": 0.7425
+        },
+        "cause": {
+          "correct": 400,
+          "n": 400,
+          "rate": 1.0
+        },
+        "outcome": {
+          "correct": 342,
+          "n": 399,
+          "rate": 0.8571428571428571
+        }
+      },
+      "core_exact": {
+        "correct": 258,
+        "n": 399,
+        "rate": 0.6466165413533834
+      },
+      "model": "ministral-3:8b",
+      "model_digest": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+      "run_id": "e4c530a9aeffe407a3a16c84",
+      "dataset_id": "f0948cce389b8cd47d9490ff",
+      "provenance": "author-supplied machine aggregate; not raw-ledger-verified"
+    },
+    {
+      "version": "v055",
+      "path": "results/v055/syntax-qwen.json",
+      "sha256": "62a477a561768b0c24a7e7edce213161d45112bca22533297108e13f37bdf399",
+      "planned": 400,
+      "completed": 400,
+      "fields": {
+        "invariant": {
+          "correct": 231,
+          "n": 400,
+          "rate": 0.5775
+        },
+        "cause": {
+          "correct": 400,
+          "n": 400,
+          "rate": 1.0
+        },
+        "outcome": {
+          "correct": 366,
+          "n": 400,
+          "rate": 0.915
+        }
+      },
+      "core_exact": {
+        "correct": 205,
+        "n": 400,
+        "rate": 0.5125
+      },
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "run_id": "c6a8598ecc9b116cf0f5db60",
+      "dataset_id": "f0948cce389b8cd47d9490ff",
+      "provenance": "author-supplied machine aggregate; not raw-ledger-verified"
+    },
+    {
+      "version": "v056",
+      "path": "results/v056/generalization-ministral.json",
+      "sha256": "6431fae798cbc2f5e8c8d6dcad4673720278d572fa5564cfbbc9eb4c92132e77",
+      "planned": 400,
+      "completed": 400,
+      "fields": {
+        "invariant": {
+          "correct": 400,
+          "n": 400,
+          "rate": 1.0
+        },
+        "cause": {
+          "correct": 392,
+          "n": 400,
+          "rate": 0.98
+        },
+        "outcome": {
+          "correct": 378,
+          "n": 400,
+          "rate": 0.945
+        }
+      },
+      "core_exact": {
+        "correct": 370,
+        "n": 400,
+        "rate": 0.925
+      },
+      "model": "ministral-3:8b",
+      "model_digest": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+      "run_id": "51623328113402bddc9a6c78",
+      "dataset_id": "83f7f60b6e183126d4e48d29",
+      "provenance": "author-supplied machine aggregate; not raw-ledger-verified"
+    },
+    {
+      "version": "v056",
+      "path": "results/v056/generalization-qwen.json",
+      "sha256": "ed4219ca1625cef13b7e49c40e969de944c777adee7b773c46820e35533e3070",
+      "planned": 400,
+      "completed": 400,
+      "fields": {
+        "invariant": {
+          "correct": 396,
+          "n": 400,
+          "rate": 0.99
+        },
+        "cause": {
+          "correct": 392,
+          "n": 400,
+          "rate": 0.98
+        },
+        "outcome": {
+          "correct": 362,
+          "n": 400,
+          "rate": 0.905
+        }
+      },
+      "core_exact": {
+        "correct": 356,
+        "n": 400,
+        "rate": 0.89
+      },
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "run_id": "1252cf33f53e7247bdf15a6b",
+      "dataset_id": "83f7f60b6e183126d4e48d29",
+      "provenance": "author-supplied machine aggregate; not raw-ledger-verified"
+    },
+    {
+      "version": "v057",
+      "path": "results/v057/interaction-ministral.json",
+      "sha256": "2d901e6fb6d6a6231df59bef7e3819fc42de15b7f86269f4190efa80e5c1c902",
+      "planned": 384,
+      "completed": 384,
+      "fields": {
+        "invariant": {
+          "correct": 384,
+          "n": 384,
+          "rate": 1.0
+        },
+        "cause": {
+          "correct": 384,
+          "n": 384,
+          "rate": 1.0
+        },
+        "outcome": {
+          "correct": 281,
+          "n": 384,
+          "rate": 0.7317708333333334
+        }
+      },
+      "core_exact": {
+        "correct": 281,
+        "n": 384,
+        "rate": 0.7317708333333334
+      },
+      "model": "ministral-3:8b",
+      "model_digest": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+      "run_id": "dcb3f9fceffd77aa32f5f419",
+      "dataset_id": "b9684e44a5cab853b8ad040e",
+      "provenance": "author-supplied machine aggregate; not raw-ledger-verified"
+    },
+    {
+      "version": "v057",
+      "path": "results/v057/interaction-qwen.json",
+      "sha256": "b22b0a30cbb18a32e2c92acf636173c40eb4914f28fca7e5d58232689153457c",
+      "planned": 384,
+      "completed": 384,
+      "fields": {
+        "invariant": {
+          "correct": 384,
+          "n": 384,
+          "rate": 1.0
+        },
+        "cause": {
+          "correct": 384,
+          "n": 384,
+          "rate": 1.0
+        },
+        "outcome": {
+          "correct": 256,
+          "n": 384,
+          "rate": 0.6666666666666666
+        }
+      },
+      "core_exact": {
+        "correct": 256,
+        "n": 384,
+        "rate": 0.6666666666666666
+      },
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "run_id": "3c853490839f57e16f1c15f4",
+      "dataset_id": "b9684e44a5cab853b8ad040e",
+      "provenance": "author-supplied machine aggregate; not raw-ledger-verified"
+    },
+    {
+      "version": "v058",
+      "path": "results/v058/salience-ministral.json",
+      "sha256": "cd121191073b1ff224b72c9a0be3c6f9cd8dc99a3c7033bf0408da0f0ebefa22",
+      "planned": 480,
+      "completed": 480,
+      "fields": {
+        "invariant": {
+          "correct": 480,
+          "n": 480,
+          "rate": 1.0
+        },
+        "cause": {
+          "correct": 480,
+          "n": 480,
+          "rate": 1.0
+        },
+        "outcome": {
+          "correct": 377,
+          "n": 480,
+          "rate": 0.7854166666666667
+        }
+      },
+      "core_exact": {
+        "correct": 377,
+        "n": 480,
+        "rate": 0.7854166666666667
+      },
+      "model": "ministral-3:8b",
+      "model_digest": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+      "run_id": "ff29013b3dcd5a5261d4bb6d",
+      "dataset_id": "13c491ede86444a2af30d7c7",
+      "provenance": "author-supplied machine aggregate; not raw-ledger-verified"
+    },
+    {
+      "version": "v058",
+      "path": "results/v058/salience-qwen.json",
+      "sha256": "30340b8ca030a895300b163d1a8bdea2cb3c0708dc6956d7e0d2639c6d33487f",
+      "planned": 480,
+      "completed": 480,
+      "fields": {
+        "invariant": {
+          "correct": 480,
+          "n": 480,
+          "rate": 1.0
+        },
+        "cause": {
+          "correct": 480,
+          "n": 480,
+          "rate": 1.0
+        },
+        "outcome": {
+          "correct": 336,
+          "n": 479,
+          "rate": 0.7014613778705637
+        }
+      },
+      "core_exact": {
+        "correct": 336,
+        "n": 479,
+        "rate": 0.7014613778705637
+      },
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "run_id": "f449f0027066320e2a090605",
+      "dataset_id": "13c491ede86444a2af30d7c7",
+      "provenance": "author-supplied machine aggregate; not raw-ledger-verified"
+    },
+    {
+      "version": "v059",
+      "path": "results/v059/dissociation-ministral.json",
+      "sha256": "0afbeba00a8726a5843a916da23a34db96451ebc6b5b2acd0e847715d2ede787",
+      "planned": 384,
+      "completed": 384,
+      "fields": {
+        "invariant": {
+          "correct": 384,
+          "n": 384,
+          "rate": 1.0
+        },
+        "cause": {
+          "correct": 384,
+          "n": 384,
+          "rate": 1.0
+        },
+        "outcome": {
+          "correct": 283,
+          "n": 384,
+          "rate": 0.7369791666666666
+        }
+      },
+      "core_exact": {
+        "correct": 283,
+        "n": 384,
+        "rate": 0.7369791666666666
+      },
+      "model": "ministral-3:8b",
+      "model_digest": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+      "run_id": "2bbd23076f777a1ad089e1a6",
+      "dataset_id": "7bb4296cc9e8f639ec0b81b7",
+      "provenance": "author-supplied machine aggregate; not raw-ledger-verified"
+    },
+    {
+      "version": "v059",
+      "path": "results/v059/dissociation-qwen.json",
+      "sha256": "e68df56c5f50c85ba2f13a33953c5424703395d1386e0efdd64d91d32e1d6359",
+      "planned": 384,
+      "completed": 384,
+      "fields": {
+        "invariant": {
+          "correct": 384,
+          "n": 384,
+          "rate": 1.0
+        },
+        "cause": {
+          "correct": 379,
+          "n": 384,
+          "rate": 0.9869791666666666
+        },
+        "outcome": {
+          "correct": 328,
+          "n": 384,
+          "rate": 0.8541666666666666
+        }
+      },
+      "core_exact": {
+        "correct": 323,
+        "n": 384,
+        "rate": 0.8411458333333334
+      },
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "run_id": "396687a0bd953e75d3675785",
+      "dataset_id": "7bb4296cc9e8f639ec0b81b7",
+      "provenance": "author-supplied machine aggregate; not raw-ledger-verified"
+    }
+  ],
+  "anchor_replay": {
+    "ministral-3:8b": {
+      "v057_to_v058": {
+        "n": 96,
+        "agreement": 96,
+        "patterns": {
+          "00": 27,
+          "11": 69
+        }
+      },
+      "v058_to_v059": {
+        "n": 96,
+        "agreement": 96,
+        "patterns": {
+          "00": 27,
+          "11": 69
+        }
+      },
+      "three_runs": {
+        "n": 96,
+        "agreement": 96,
+        "patterns": {
+          "000": 27,
+          "111": 69
+        }
+      }
+    },
+    "qwen3:4b-instruct-2507-q4_K_M": {
+      "v057_to_v058": {
+        "n": 96,
+        "agreement": 96,
+        "patterns": {
+          "00": 29,
+          "11": 67
+        }
+      },
+      "v058_to_v059": {
+        "n": 96,
+        "agreement": 96,
+        "patterns": {
+          "00": 29,
+          "11": 67
+        }
+      },
+      "three_runs": {
+        "n": 96,
+        "agreement": 96,
+        "patterns": {
+          "000": 29,
+          "111": 67
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Counts are reported completed generation requests, not independent tasks, unique prompts or unique model responses.",
+    "Comparison v053 counts only its symmetric run; v054 counts only A/B/C new pilot observations, not reused references.",
+    "The full v054 extension is bundled but was not fully evaluated.",
+    "Manifest checks and aggregate-derived comparisons do not independently verify the original raw observations.",
+    "Do not pool diagnostic panels as a single model score; arms, prompts, repetitions and oracle assistance differ."
+  ]
+}

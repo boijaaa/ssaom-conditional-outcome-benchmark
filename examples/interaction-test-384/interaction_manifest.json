@@ -1,0 +1,48 @@
+{
+  "diagnostic_version": "semantic-syntax-interaction-v0.5.7",
+  "design_seed": 37,
+  "families_digest": "8d42b705ad942779ad7eaeae68db6e152171a8f4a5961ccfcbf0a15d94fffc75",
+  "tasks_digest": "702f619539cddef2d20f5740fc2f36b32928239cb1f92be6a042ad5a9406fb41",
+  "reward_model_digest": "3f11b4f83bd2ce4e54425a4110f4da4b8d998e79ac4ef3ac5ffb6054c7ff5975",
+  "design": {
+    "questions": 384,
+    "parent_families": 12,
+    "base_cases": 24,
+    "cells_per_family": 32,
+    "domain_families": {
+      "ceramics_workshop": 4,
+      "community_garden": 4,
+      "instrument_rehearsal": 4
+    },
+    "predicate_families": {
+      "and": 6,
+      "xor": 6
+    },
+    "axes": {
+      "syntax_cell": [
+        "L",
+        "I"
+      ],
+      "scope": [
+        "direct",
+        "negated"
+      ],
+      "rule_order": [
+        "normal_first",
+        "exception_first"
+      ],
+      "normal_truth": [
+        false,
+        true
+      ],
+      "current_truth": [
+        false,
+        true
+      ]
+    }
+  },
+  "training_executed": false,
+  "repair_enabled": false,
+  "source": "new synthetic factorial families",
+  "diagnostic_id": "b9684e44a5cab853b8ad040e"
+}
