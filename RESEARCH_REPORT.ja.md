@@ -64,5 +64,7 @@ Ministralでは22/93件、Qwenでは3/96件で結果選択を誤った。
 今後は実測を増やさず、ベンチマークの文書化・配布を優先する。
 研究報告書英語版 RESEARCH_REPORT.md、集計 consolidated_results.json、
 各版の詳細結果 results/、実験プロトコルを利用できる。
-外部公開は未実施。第三者の追試・独立レビューは今後の課題であり、
+v1.0.0 は [GitHub](https://github.com/boijaaa/ssaom-conditional-outcome-benchmark) と
+[Hugging Face](https://huggingface.co/datasets/boijaaa/ssaom-conditional-outcome-benchmark-v1) で公開済み。
+第三者の追試・独立レビューは今後の課題であり、
 今回の完成物の受け取りに追加実測は必要ない。

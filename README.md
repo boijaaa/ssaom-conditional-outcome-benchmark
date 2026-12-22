@@ -6,6 +6,8 @@ SSAOM (Structural Salience and Affective Over-Mapping) is an exploratory benchma
 
 The benchmark measures **observable answers**, not hidden reasoning, emotion, intelligence or an internal causal mechanism.
 
+**Dataset:** [Hugging Face — boijaaa/ssaom-conditional-outcome-benchmark-v1](https://huggingface.co/datasets/boijaaa/ssaom-conditional-outcome-benchmark-v1)
+
 ## What is included
 
 - 9 frozen evaluation configurations: 4,148 dataset rows and 3,656 distinct exact prompt strings.
