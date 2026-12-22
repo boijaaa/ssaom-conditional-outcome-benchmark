@@ -57,6 +57,10 @@ The companion dataset is organized into the nine configurations above. Send only
 
 The original large wording effect did not generalize uniformly. Correct intermediate cues improve some conditions but do not establish the cause of a model's hidden computation. The cue arms intentionally simplify the task and must be reported separately. The two local model configurations are not a general leaderboard.
 
+## Extension: rule-pull
+
+A separate 384-question follow-up, outside the nine frozen configurations and their counts, crosses which side is written as the exception with rule order and A/B position. Qwen3 4B leaned toward the exception under direct (+0.20) and negated (+0.42) rules, in all 12 themes each time. Ministral 3 8B made no errors on direct rules and leaned toward the first-listed rule on negated ones (+0.22). See [extensions/rule-pull](extensions/rule-pull/README.md) for the full table and limitations.
+
 ## Limitations and intended use
 
 - Public, synthetic English tasks with correlated families and variants; unsuitable as secret held-out test data.

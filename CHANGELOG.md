@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Add the separate rule-pull extension (`extensions/rule-pull`): questions, runner and four author-supplied reports. The nine frozen configurations, 14 archived reports and version number are unchanged.
+
 ## 1.0.0 — 2026-12-23
 - Formal distribution package: concise benchmark guide, citation metadata, explicit dataset-license scope, release inventory, and archival upload instructions.
 - Preserve all nine frozen task configurations and all 14 aggregate reports byte-for-byte from v0.6.0.
