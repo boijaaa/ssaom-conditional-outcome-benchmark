@@ -6,6 +6,8 @@ Structural Salience and Affective Over-Mapping — LLM応答計測・学習デ�
 [日本語研究報告書](RESEARCH_REPORT.ja.md)、[英語報告書](RESEARCH_REPORT.md)、
 集計 consolidated_results.json を収録。
 
+**データセット：** [Hugging Face — boijaaa/ssaom-conditional-outcome-benchmark-v1](https://huggingface.co/datasets/boijaaa/ssaom-conditional-outcome-benchmark-v1)
+
 ## 目的
 構造保持と感情表現を分離して観測し、LLM候補応答の比較、学習用候補の収集、仮説の定量検証につなげる。公開される要約や任意のテキストだけを観測し、モデルの内部状態・報酬・主観的体験を推定できたとは主張しない。
 
