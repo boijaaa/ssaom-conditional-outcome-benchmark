@@ -1,0 +1,69 @@
+# SSAOM Conditional Outcome Benchmark
+
+**v1.0.0 · Controlled evaluation of conditional outcome selection**
+
+SSAOM (Structural Salience and Affective Over-Mapping) is an exploratory benchmark for measuring whether a language model retains explicitly stated constraints, identifies the relevant deciding variable, and selects the outcome implied by the current condition. Matched prompt variants vary conditional framing, discourse markers, rule order and logically equivalent negation.
+
+The benchmark measures **observable answers**, not hidden reasoning, emotion, intelligence or an internal causal mechanism.
+
+## What is included
+
+- 9 frozen evaluation configurations: 4,148 dataset rows and 3,656 distinct exact prompt strings.
+- 14 archived aggregate reports covering 5,296 reported completed local generation requests from two quantized model configurations.
+- Python generators, schema-aware scorers, resumable local Ollama runners, offline integration, and unit tests.
+- [Research report (English)](RESEARCH_REPORT.md) · [研究報告書 (日本語)](RESEARCH_REPORT.ja.md) · [Full Japanese guide](README.ja.md) · [Historical protocols and commands](HISTORY.md)
+
+These are related prompt variants and repeated anchors, not 4,148 independent reasoning problems. The full marker extension was not evaluated. The original response ledgers are not included.
+
+## Choose a configuration
+
+| Configuration | Rows | Design |
+|---|---:|---|
+| default | 100 | Normal/reversal baseline |
+| diagnostic_v052 | 400 | Rule order and option position |
+| framing_v053 | 400 | Symmetric conditional wording |
+| markers_v054 | 1,200 | Marker ablation (300 newly evaluated in pilot) |
+| syntax_v055 | 400 | Four syntax forms |
+| generalization_v056 | 400 | New domains and predicate types |
+| interaction_v057 | 384 | Crossed syntax, negation, order and truth |
+| salience_v058 | 480 | Marker and side-negation panels |
+| dissociation_v059 | 384 | Truth/branch probes and assisted conditions |
+
+See [configuration map and scoring guide](BENCHMARK.md) for the exact local paths, evaluation conventions and assisted arms.
+
+## Quick start
+
+Python 3.10 or later. Run from the repository root.
+
+```bash
+python -m ssaom consolidate --directory . --output consolidated_results.json
+python -m unittest discover -s tests -v
+```
+
+This is an **offline** verification of the archived dataset manifests and report-derived counts; no model inference is required. The optional fitting module requires NumPy. To run a fresh benchmark with your own model, use the protocol commands in [HISTORY.md](HISTORY.md).
+
+The companion dataset is organized into the nine configurations above. Send only each row's `prompt` to the model; use `gold_answers` and `response_schema` (where supplied) only for local scoring. Do not include the answer key in the model input.
+
+## Selected reported findings
+
+| Matched contrast | Ministral-3:8B | Qwen3:4B Instruct |
+|---|---:|---:|
+| Original normal cases, legacy → explicit if (v055) | 21/50 → 50/50 | 46/50 → 50/50 |
+| New-domain normal cases, legacy → explicit if (v056) | 45/50 → 48/50 | 41/50 → 46/50 |
+| Direct → logically equivalent negated scope (v057) | −32.81 pp | −36.46 pp |
+| Negated-case probe → externally supplied truth (v059) | 26/48 → 36/48 | 29/48 → 46/48 |
+
+The original large wording effect did not generalize uniformly. Correct intermediate cues improve some conditions but do not establish the cause of a model's hidden computation. The cue arms intentionally simplify the task and must be reported separately. The two local model configurations are not a general leaderboard.
+
+## Limitations and intended use
+
+- Public, synthetic English tasks with correlated families and variants; unsuitable as secret held-out test data.
+- Known-answer symbolic grading, not neural reward-model training.
+- No independent human wording-equivalence review; some contrasts have only 12 parent families.
+- Exploratory, unadjusted intervals; report per-configuration/arm denominators. Avoid pooling all tests or ranking models from unequal conditions.
+- One transcribed and thirteen machine-generated author-supplied aggregates; the offline integration does not independently recompute raw responses.
+- No measurements of affective language or private thinking summaries in these closed-choice evaluations.
+
+## Citation and licenses
+
+Please cite **SSAOM project (2026), SSAOM Conditional Outcome Benchmark, v1.0.0**. See [CITATION.cff](CITATION.cff) and [CITATION.md](CITATION.md). Software: [MIT](LICENSE). The nine frozen benchmark datasets: [CC BY 4.0](DATASET_LICENSE.md). See the [change log](CHANGELOG.md) for version provenance.
