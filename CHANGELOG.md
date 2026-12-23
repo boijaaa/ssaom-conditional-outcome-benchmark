@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Add the separate echo-free extension (`extensions/echo-free`): 192 questions reworking the default 100, a runner, checks, reports and raw responses for two models, and a raw re-run of the default 100. The nine frozen configurations, 14 archived reports and version number are unchanged.
 - Add the separate rule-pull extension (`extensions/rule-pull`): questions, runner and four author-supplied reports. The nine frozen configurations, 14 archived reports and version number are unchanged.
 - Document in the rule-pull results that Qwen3 4B's negated-rule accuracy is near chance overall, and its lean toward the no-reply action. Scope the Japanese report's "no further measurement" statement to v1.0.0. No data or scores changed.
 

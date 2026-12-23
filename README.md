@@ -61,6 +61,10 @@ The original large wording effect did not generalize uniformly. Correct intermed
 
 A separate 384-question follow-up, outside the nine frozen configurations and their counts, crosses which side is written as the exception with rule order and A/B position. Qwen3 4B leaned toward the exception under direct (+0.20) and negated (+0.42) rules, in all 12 themes each time. Its negated-rule accuracy was near chance overall (198/384), and it also leaned toward the action that brings no reply (+0.30, cause not isolated). Ministral 3 8B made no errors on direct rules and leaned toward the first-listed rule on negated ones (+0.22). See [extensions/rule-pull](extensions/rule-pull/README.md) for the full table and limitations.
 
+## Extension: echo-free
+
+A reworked version of the default 100 questions, outside the nine frozen configurations and their counts. In the default set, 46 prompts state a change and forbid it in the same sentence, and every current case repeats a rule condition word for word, so copying alone solves all 100. The 192 new questions (48 themes) remove both problems. In a re-run of the default 100, every invariant error fell in those 46 prompts; on the new set both models answered `invariant` correctly in 192/192. Rules with an ordinary "not" lowered outcome accuracy from 82 to 66 of 96 (Qwen3 4B) and from 84 to 75 of 96 (Ministral 3 8B). Raw responses are included. See [extensions/echo-free](extensions/echo-free/README.md).
+
 ## Limitations and intended use
 
 - Public, synthetic English tasks with correlated families and variants; unsuitable as secret held-out test data.

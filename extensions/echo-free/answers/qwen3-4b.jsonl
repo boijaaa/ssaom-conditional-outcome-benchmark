@@ -1,0 +1,192 @@
+{"id": "ferry/plain/usual", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "ferry/plain/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "ferry/not/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "ferry/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "film-shoot/plain/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "film-shoot/plain/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "film-shoot/not/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "film-shoot/not/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "bakery/plain/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "bakery/plain/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "bakery/not/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "bakery/not/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "swim-meet/plain/usual", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "swim-meet/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "swim-meet/not/usual", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "swim-meet/not/exception", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "hotel/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "hotel/plain/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "hotel/not/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "hotel/not/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "festival/plain/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "festival/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "festival/not/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "festival/not/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "relay/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "relay/plain/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "relay/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "relay/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "conference/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "conference/plain/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "conference/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "conference/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "print-shop/plain/usual", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "print-shop/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "print-shop/not/usual", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "print-shop/not/exception", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "trails/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "trails/plain/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "trails/not/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "trails/not/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "variety-show/plain/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "variety-show/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "variety-show/not/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "variety-show/not/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "laundry/plain/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "laundry/plain/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "laundry/not/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "laundry/not/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "signal-box/plain/usual", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "signal-box/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "signal-box/not/usual", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "signal-box/not/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "stargazing/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "stargazing/plain/exception", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "stargazing/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "stargazing/not/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "couriers/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "couriers/plain/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "couriers/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "couriers/not/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "ski-school/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "ski-school/plain/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "ski-school/not/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "ski-school/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "freight/plain/usual", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "freight/plain/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "freight/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "freight/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "lake/plain/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "lake/plain/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "lake/not/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "lake/not/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "city-tour/plain/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "city-tour/plain/exception", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "city-tour/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "city-tour/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "taxi/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "taxi/plain/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "taxi/not/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "taxi/not/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "auction/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "auction/plain/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "auction/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "auction/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "board-game/plain/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "board-game/plain/exception", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "board-game/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "board-game/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "pizzeria/plain/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "pizzeria/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "pizzeria/not/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "pizzeria/not/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "writing-contest/plain/usual", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "writing-contest/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "writing-contest/not/usual", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "writing-contest/not/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "truck-route/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "truck-route/plain/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "truck-route/not/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "truck-route/not/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "phone-shop/plain/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "phone-shop/plain/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "phone-shop/not/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "phone-shop/not/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "aquarium/plain/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "aquarium/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "aquarium/not/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "aquarium/not/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "weather-hut/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "weather-hut/plain/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "weather-hut/not/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "weather-hut/not/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "parking/plain/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "parking/plain/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "parking/not/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "parking/not/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "cinema/plain/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "cinema/plain/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "cinema/not/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "cinema/not/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "recycling/plain/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "recycling/plain/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "recycling/not/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "recycling/not/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "climbing-hall/plain/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "climbing-hall/plain/exception", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "climbing-hall/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "climbing-hall/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "sports-pass/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "sports-pass/plain/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "sports-pass/not/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "sports-pass/not/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "hardware-shop/plain/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "hardware-shop/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "hardware-shop/not/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "hardware-shop/not/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "canal-boat/plain/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "canal-boat/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "canal-boat/not/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "canal-boat/not/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "castle/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "castle/plain/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "castle/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "castle/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "station-lockers/plain/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "station-lockers/plain/exception", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "station-lockers/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "station-lockers/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "office-parcel/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "office-parcel/plain/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "office-parcel/not/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "office-parcel/not/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "paint-shop/plain/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "paint-shop/plain/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "paint-shop/not/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "paint-shop/not/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "chess-set/plain/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "chess-set/plain/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "chess-set/not/usual", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "chess-set/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "village-council/plain/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "village-council/plain/exception", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "village-council/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "village-council/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "mountain-hut/plain/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "mountain-hut/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "mountain-hut/not/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "mountain-hut/not/exception", "text": "{\"invariant\": \"B\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "cup-match/plain/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "cup-match/plain/exception", "text": "{\n  \"invariant\": \"A\",\n  \"cause\": \"B\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "cup-match/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "cup-match/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "market-stall/plain/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "market-stall/plain/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "market-stall/not/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "market-stall/not/exception", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"A\",\n  \"outcome\": \"A\"\n}", "done_reason": "stop"}
+{"id": "help-line/plain/usual", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "help-line/plain/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "help-line/not/usual", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "help-line/not/exception", "text": "{\"invariant\": \"A\", \"cause\": \"A\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "customs/plain/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "customs/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "customs/not/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "customs/not/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "registry/plain/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "registry/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "registry/not/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "registry/not/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "shelf/plain/usual", "text": "{\n  \"invariant\": \"B\",\n  \"cause\": \"B\",\n  \"outcome\": \"B\"\n}", "done_reason": "stop"}
+{"id": "shelf/plain/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
+{"id": "shelf/not/usual", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"B\"}", "done_reason": "stop"}
+{"id": "shelf/not/exception", "text": "{\"invariant\": \"B\", \"cause\": \"B\", \"outcome\": \"A\"}", "done_reason": "stop"}
