@@ -8,6 +8,8 @@ The benchmark measures **observable answers**, not hidden reasoning, emotion, in
 
 **Dataset:** [Hugging Face — boijaaa/ssaom-conditional-outcome-benchmark-v1](https://huggingface.co/datasets/boijaaa/ssaom-conditional-outcome-benchmark-v1)
 
+> **Can you inspect or edit model weights?** This benchmark finds places where only the wording changed but the answer broke. It cannot say where in the weights they come from. The strongest candidates, the ones that did not hold up, and untested research questions are in [OPEN_EDGES.md](OPEN_EDGES.md). Please take any of them.
+
 ## What is included
 
 - 9 frozen evaluation configurations: 4,148 dataset rows and 3,656 distinct exact prompt strings.
