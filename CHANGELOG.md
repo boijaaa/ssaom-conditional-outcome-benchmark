@@ -2,7 +2,7 @@
 
 ## Unreleased
 - Add `OPEN_EDGES.md` and `OPEN_EDGES.ja.md`: wording effects found so far, including one that shrank on new topics, and untested research questions for people who can inspect weights. Link them from the READMEs. No data, scores or version number changed.
-- Record in `OPEN_EDGES.md` a first test of proposal A on Qwen3 4B, which did not support it.
+- Record in `OPEN_EDGES.md` first tests on Qwen3 4B: proposal A was not supported, and a simple form of proposal B gave a weak lead that did not reproduce on echo-free. Also record its lean toward option B on negated `interaction_v057` prompts.
 - Add the separate echo-free extension (`extensions/echo-free`): 192 questions reworking the default 100, a runner, checks, reports and raw responses for two models, and a raw re-run of the default 100. The nine frozen configurations, 14 archived reports and version number are unchanged.
 - Add the separate rule-pull extension (`extensions/rule-pull`): questions, runner and four author-supplied reports. The nine frozen configurations, 14 archived reports and version number are unchanged.
 - Document in the rule-pull results that Qwen3 4B's negated-rule accuracy is near chance overall, and its lean toward the no-reply action. Scope the Japanese report's "no further measurement" statement to v1.0.0. No data or scores changed.
