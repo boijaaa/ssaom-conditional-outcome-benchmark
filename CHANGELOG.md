@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Add the separate negation-trace extension (`extensions/negation-trace`): two Colab notebooks used for the first tests of proposals A and B, and their printed results. The nine frozen configurations, 14 archived reports and version number are unchanged.
 - Add `OPEN_EDGES.md` and `OPEN_EDGES.ja.md`: wording effects found so far, including one that shrank on new topics, and untested research questions for people who can inspect weights. Link them from the READMEs. No data, scores or version number changed.
 - Record in `OPEN_EDGES.md` first tests on Qwen3 4B: proposal A was not supported, and a simple form of proposal B gave a weak lead that did not reproduce on echo-free. Also record its lean toward option B on negated `interaction_v057` prompts.
 - Add the separate echo-free extension (`extensions/echo-free`): 192 questions reworking the default 100, a runner, checks, reports and raw responses for two models, and a raw re-run of the default 100. The nine frozen configurations, 14 archived reports and version number are unchanged.

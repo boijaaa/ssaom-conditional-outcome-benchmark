@@ -54,7 +54,7 @@ Ministral's 29-question gain became 3 on new topics. The original topics are the
 
 ## Questions to answer
 
-**These are proposals. A and B have each had one small test, on one model; C and D are untested.** The notebooks used for those tests are not in this repository.
+**These are proposals. A and B have each had one small test, on one model; C and D are untested.** The notebooks and their printed results are in [extensions/negation-trace](extensions/negation-trace/README.md).
 
 **A. Is edge 1 the known late-layer shortcut?**
 Zhou et al., [How Language Models Process Negation](https://arxiv.org/abs/2605.03052) (2026, [code](https://github.com/Ja1Zhou/LM_Negation)), report that attention in later layers pushes the un-negated answer, and that restricting it raises accuracy on negated prompts. Their prompts are of the form "An animal that is not an amphibian is a ...". As far as we can tell from the paper, it does not test choosing between stated rules.
