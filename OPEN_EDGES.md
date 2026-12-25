@@ -28,7 +28,7 @@ The sets differ in topics and design, so the sizes of the drops cannot be compar
 
 In echo-free, the answer was rarely reversed outright. More often it stopped following the value given in the current case. Skipping the word "not" therefore does not explain most of that drop.
 
-**On `interaction_v057`, Qwen3 4B seems unable to read the negated rules rather than reading them backwards, and it leans toward B.** Every question was asked twice, the second time with the contents of the outcome options A and B swapped (2026-12-26, unquantized float16, `invariant` and `cause` filled in with the correct answers):
+**On `interaction_v057`, Qwen3 4B does no better than chance on the negated rules, and it leans toward B.** Every question was asked twice, the second time with the contents of the outcome options A and B swapped (2026-12-26, unquantized float16, `invariant` and `cause` filled in with the correct answers):
 
 | Set, rules | Correct, original | Correct, swapped | Chose A, original | Chose A, swapped |
 |---|---:|---:|---:|---:|
@@ -38,6 +38,8 @@ In echo-free, the answer was rarely reversed outright. More often it stopped fol
 | echo-free, not | 74.0% | 64.6% | 55.2% | 56.2% |
 
 A is correct in half of the questions. On negated `interaction_v057` prompts the choice stayed on B when the contents moved, so the lean is toward the letter B or the second option, not toward a particular outcome. These two cannot be told apart here. Echo-free did not show this lean. Whether Ministral 3 8B does the same has not been checked.
+
+Accuracy near chance does not show that the rules go unread. In every negated `interaction_v057` question, the current case makes the statement inside the *other* rule true, so a model that follows that statement and misses the negation picks the wrong outcome. Correct readings and such errors could cancel out. From the totals, at least 80 of the 192 negated questions were answered B both times, and up to 60 could have been given the wrong outcome both times. The answers to individual questions were not saved, so these cases cannot be separated yet.
 
 ### 2. Which way the answer leans
 
