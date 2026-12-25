@@ -43,11 +43,28 @@ Ministral's 29-question gain became 3 on new topics. The original topics are the
 
 ## Questions to answer
 
-**These are proposals. None of them has been tested here.**
+**These are proposals. A has had one small test, on one model; B, C and D are untested.**
 
 **A. Is edge 1 the known late-layer shortcut?**
 Zhou et al., [How Language Models Process Negation](https://arxiv.org/abs/2605.03052) (2026, [code](https://github.com/Ja1Zhou/LM_Negation)), report that attention in later layers pushes the un-negated answer, and that restricting it raises accuracy on negated prompts. Their prompts are of the form "An animal that is not an amphibian is a ...". As far as we can tell from the paper, it does not test choosing between stated rules.
 *Test:* apply their intervention to matched direct and negated prompts from `interaction_v057`. If the same shortcut is responsible, negated accuracy should rise while direct accuracy holds.
+
+*Result so far (2026-12-26, Qwen3 4B Instruct 2507, unquantized float16): not supported.* Negated accuracy did not rise. The edge itself was present: 163/192 direct and 86/192 negated, so quantization is not needed to produce it.
+
+The last token before the outcome answer was restricted to the first token and itself, from one layer to the end. The search used half of the `interaction_v057` families (96 direct and 96 negated prompts):
+
+| Restricted from | Direct | Negated |
+|---|---:|---:|
+| nothing | 83% | 47% |
+| layer 26 of 36 to the end | 85% | 44% |
+| layer 25 to the end | 58% | 51% |
+| layer 24 to the end | 50% | 52% |
+
+- The rule fixed in advance found no useful starting layer. It fell back to restricting only the last layer, which changed negated accuracy by -1.0 points on the other families and -1.0 on echo-free.
+- Direct accuracy survives when layers 26 to 36 cannot look back, and is lost when layers 24 and 25 cannot either. This suggests that the last token collects its answer by about layer 25, and that on negated prompts the answer it collects is already wrong. The table was read after the run and has not been confirmed on other questions.
+- Only the last token was restricted. Nothing was tested about how earlier tokens read the rules.
+- `invariant` and `cause` were filled in with the correct answers, so that only `outcome` was measured.
+- This does not contradict the paper, whose prompts are different.
 
 **B. Can the matched prompts point to the parts responsible?**
 Score how much each head, layer or weight matters on negated prompts and on the matching direct prompts, and keep those that matter only for the negated ones. Then change them.
