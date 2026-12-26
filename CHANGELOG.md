@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- Add the separate two-maps extension (`extensions/two-maps`): 168 questions with two notes that may conflict, a runner, reports and raw responses for two models. Neither model averaged the two notes; both usually kept one and dropped the other. The nine frozen configurations, 14 archived reports and version number are unchanged.
+- Add the separate on-paper extension (`extensions/on-paper`): one-way round 2 questions answered four ways (288 questions), with a runner, reports and raw responses for two models. It tests trait 5 of the one-way checklist, now marked absent in both models. Update the one-way page accordingly; the checklist is unchanged.
+- Add a second run of one-way round 2 for both models (`v2-rerun-*`). 10 and 4 of 528 answers changed; the verdicts did not.
 - Correct an overstatement in the one-way README and `OPEN_EDGES`: for opposites in round 3, errors appeared in every option position, but two of the six model-position cells (Qwen3 4B with A, 5/16; Ministral 3 8B with C, 7/16) were below half. No question, response, report, count or version number changed.
 - Add the raw pilot and round 2 responses of both models to the one-way extension, so all six reports can now be rebuilt from raw responses. Splitting round 2 by option position leaves its main result unchanged: with negation on both sides, both models were wrong more than half the time in every position. No question, report or version number changed.
 - Add the raw round 3 responses of both models to the one-way extension (`extensions/one-way/answers`) with tests that rebuild the two reports from them. Correct the reading of one result: for unrelated words, most of Qwen3 4B's errors follow a lean toward option C, so that finding now stands for Ministral 3 8B only. No question, report or version number changed.

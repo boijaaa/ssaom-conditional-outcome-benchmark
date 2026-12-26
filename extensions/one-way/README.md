@@ -33,9 +33,10 @@ hoho論理学は、「PならQ」を一方通行でなく、イコールとし�
 | 1 | 3回目、否定なしの反対語 | 38/48 | 42/48 | **2つとも「あり」** |
 | 2 | 2回目、ルールと事実の両方に not | 19/24 | 19/24 | |
 | 2 | 3回目、両方に not の反対語 | 28/48 | 32/48 | **2つとも「あり」** |
-| 3〜5 | まだ | まだ | まだ | まだ |
+| 3、4 | まだ | まだ | まだ | まだ |
+| 5 | [on-paper](../on-paper/README.md)、両方に not の問題を番号つきで書き出させる | 5/24 | 0/24 | **2つとも「なし」** |
 
-5つ揃ったかどうかはまだ分からないので、hoho LLMが見つかったとは言えない。
+特徴5が「なし」なので、この2つのモデルはどちらもhoho LLMではない。書き出させると、両方に not の崩れは 0/24 まで消えたが、正解の「どちらもありうる」までは届かなかった。
 
 ## 分かったこと
 
@@ -94,6 +95,7 @@ hoho論理学は、「PならQ」を一方通行でなく、イコールとし�
 - 関係ない言葉では、Ministral の間違いが、否定0個で 4/48、1個で 18/48、2個で 32/48 と増えた。ここは「否定が揃ったから」だけでは説明できない。結果を見てから計算したもの。
 - 反対語では、「起きる」のルールで 36/48、「そのまま」のルールで 24/48 が間違えた(2モデルの合計)。「起きる」に寄る癖も少し混ざっている。
 - 「否定が入ると矢印がイコールに化ける」という元の案は試せなかった。否定がなくても、ほぼイコールで読まれていたため。ルールのあとに「同じことは、ほかの理由でも起きる」と書いても、「どちらもありうる」と答えたのは 1/24 と 2/24 だった。
+- 同じ設定(temperature 0、seed 0)でも、答えは少し動く。2回目の528問をもう一度解かせると、Qwen は10問、Ministral は4問で答えが変わり、両方に not の間違いはどちらも 19/24 から 18/24 になった。判定は変わらない。原因は調べていない。返事は [answers](answers) の `v2-rerun-` で始まる2つ。
 - 問題文を人が確認していない。人間が同じ問題でどう間違えるかも調べていない。
 - 試し版は、1つの位置に2〜3問しかないので、選択肢の位置への寄りは判断できない。
 - モデルの返事の生データは、3回分すべて [answers](answers) に入っている。[reports](reports) は作者の手元で出たレポートで、生データから同じものを作り直せる。Qwen の3回目のレポートには「関係ない言葉でも崩れた」と出ているが、上のとおり、位置への寄りを考えに入れていない判定。
@@ -110,7 +112,7 @@ hoho論理学は、「PならQ」を一方通行でなく、イコールとし�
 
 - ルールをなくして、「ちょうちんは青くない。『ちょうちんは赤くない』は正しいか」とだけ聞いても崩れるか。
 - 大きいモデルでも崩れるか。
-- 特徴3〜5。
+- 特徴3と4。
 
 ## 動かし方
 
@@ -158,9 +160,10 @@ Hoho logic reads "if P then Q" as an equals sign instead of a one-way arrow. It 
 | 1 | round 3, opposites, no negation | 38/48 | 42/48 | **present in both** |
 | 2 | round 2, "not" in both the rule and the fact | 19/24 | 19/24 | |
 | 2 | round 3, opposites, "not" in both | 28/48 | 32/48 | **present in both** |
-| 3–5 | not yet | not yet | not yet | not yet |
+| 3, 4 | not yet | not yet | not yet | not yet |
+| 5 | [on-paper](../on-paper/README.md), "not" in both, premises written out as a numbered list | 5/24 | 0/24 | **absent in both** |
 
-Whether either model has all five is unknown, so no hoho LLM has been found yet.
+Trait 5 is absent, so neither of these models is a hoho LLM. Writing the premises out removed the error with "not" in both (0/24), but did not lead to the correct answer, "either one is possible".
 
 ## Finding
 
@@ -219,6 +222,7 @@ No theme is shared between rounds. The "both negated" effect was noticed after s
 - With unrelated words, Ministral's errors rose with the number of negations: 4/48 with none, 18/48 with one, 32/48 with two. Matching negation alone does not explain this. Computed after seeing the results.
 - With opposites, errors were 36/48 for "something happens" rules and 24/48 for "stays as it is" rules (both models together), so a lean toward "something happens" is part of that number.
 - The starting idea, that negation turns the arrow into an equals sign, could not be tested, because rules without any negation were already read that way. Adding "The same thing can also happen for other reasons." raised "either one is possible" to only 1/24 and 2/24.
+- Answers move a little even with the same settings (temperature 0, seed 0). Asking the 528 round 2 questions again changed 10 answers for Qwen and 4 for Ministral, and errors with "not" in both went from 19/24 to 18/24 for each. The verdicts do not change. The cause was not examined. The responses are the two files starting with `v2-rerun-` in [answers](answers).
 - No person has reviewed the wording, and human errors on these questions have not been measured.
 - The pilot has only 2 or 3 questions per option position, too few to judge a lean there.
 - Raw model responses for all three rounds are in [answers](answers). The [reports](reports) (in Japanese) are as produced by the author's local runs and can be rebuilt from the raw responses. Qwen's round 3 report says that unrelated words broke too. As shown above, that verdict does not take the position lean into account.
@@ -235,7 +239,7 @@ These come from a short search, not a full review. Within it, no study was found
 
 - Whether the errors remain without a rule: "The lantern is not blue. Is 'the lantern is not red' true?"
 - Whether larger models make them.
-- Traits 3–5.
+- Traits 3 and 4.
 
 ## Run
 

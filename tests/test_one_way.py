@@ -93,6 +93,17 @@ class OneWayTests(unittest.TestCase):
                     else:
                         self.assertLessEqual(max(counts), 1)
 
+    def test_round2_rerun_counts(self):
+        """README の、2回目をもう一度解かせたときの数"""
+        tasks = check.load("one_way_v2_tasks.jsonl")
+        for name, changed in (("qwen3-4b", 10), ("ministral-3-8b", 4)):
+            with self.subTest(name):
+                first, again = ({r["id"]: r["answer"] for r in check.load(f"answers/{kind}-{name}.jsonl")}
+                                for kind in ("v2", "v2-rerun"))
+                self.assertEqual(set(first), set(again))
+                self.assertEqual(changed, sum(v2.read_letter(first[i]) != v2.read_letter(again[i]) for i in first))
+                self.assertEqual([19, 18], [v2.Result(tasks, a).count("single", "unmet", 4, "happens") for a in (first, again)])
+
 
 if __name__ == "__main__":
     unittest.main()
