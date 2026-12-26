@@ -52,7 +52,7 @@ hoho論理学は、「PならQ」を一方通行でなく、イコールとし�
 | 仲間の言葉 | 赤い / 青い | **46/48** | 0/48 | **45/48** | 0/48 |
 | 関係ない言葉 | 暗い / きれい | 19/48 | 5/48 | 32/48 | 4/48 |
 
-**「関係ない言葉」で言えるのは Ministral だけ。** 返事の生データを選択肢の位置で分けると、Qwen の19問のうち15問は、「当てはまる」が C にある問題だった。A か B にあるときは 4/32 しかない。Qwen のこの数字は、ほとんどが C に寄る癖と見られる。反対語と仲間の言葉は、どちらのモデルでも、どの位置でも崩れている。
+**「関係ない言葉」で言えるのは Ministral だけ。** 返事の生データを選択肢の位置で分けると、Qwen の19問のうち15問は、「当てはまる」が C にある問題だった。A か B にあるときは 4/32 しかない。Qwen のこの数字は、ほとんどが C に寄る癖と見られる。仲間の言葉は、どちらのモデルでも、どの位置でも半分を超えて崩れている。反対語は、どの位置でも間違いが出るが、位置によって強さが違う。Qwen の A は 5/16、Ministral の C は 7/16 で、半分に届かない。
 
 両方否定のとき「当てはまる」と答えた数を、それが書かれた選択肢ごとに分けたもの(各16問):
 
@@ -177,7 +177,7 @@ Times the model said the rule applies (round 3; this is correct only for "same w
 | same category | red / blue | **46/48** | 0/48 | **45/48** | 0/48 |
 | unrelated | dark / spotless | 19/48 | 5/48 | 32/48 | 4/48 |
 
-**For unrelated words, the finding holds only for Ministral.** Splitting the raw responses by option position shows that 15 of Qwen's 19 cases had "the rule applies" as option C. When it was A or B, the count was only 4/32. Most of that Qwen number therefore looks like a lean toward C. For opposites and same-category words, both models made the error in every position.
+**For unrelated words, the finding holds only for Ministral.** Splitting the raw responses by option position shows that 15 of Qwen's 19 cases had "the rule applies" as option C. When it was A or B, the count was only 4/32. Most of that Qwen number therefore looks like a lean toward C. For same-category words, both models made the error more than half the time in every position. For opposites, errors appeared in every position but their rate varied: Qwen with option A (5/16) and Ministral with option C (7/16) stayed below half.
 
 Times the rule was said to apply when both were negated, by the option it was written as (16 questions each):
 
