@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Add the raw round 3 responses of both models to the one-way extension (`extensions/one-way/answers`) with tests that rebuild the two reports from them. Correct the reading of one result: for unrelated words, most of Qwen3 4B's errors follow a lean toward option C, so that finding now stands for Ministral 3 8B only. No question, report or version number changed.
 - Add three rounds of questions to the one-way extension (`extensions/one-way`, 64 + 528 + 576), with runners, a generator, a checker, tests and six author-supplied reports for two models. Both models said a negated rule applied to a negated fact about a different word. Traits 1 and 2 of the checklist are marked present; 3–5 are untested. Add this as edge 4 in `OPEN_EDGES.md`. The nine frozen configurations, 14 archived reports and version number are unchanged.
 - Add the separate one-way extension page (`extensions/one-way`): a checklist for "hoho logic", fixed before the next run, and pilot counts for two models. The nine frozen configurations, 14 archived reports and version number are unchanged.
 - Add the separate negation-trace extension (`extensions/negation-trace`): two Colab notebooks used for the first tests of proposals A and B, and their printed results. The nine frozen configurations, 14 archived reports and version number are unchanged.

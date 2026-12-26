@@ -52,6 +52,27 @@ class OneWayTests(unittest.TestCase):
                     return "fires" if fires or (t["rule"] == t["fact"] == "not" and t["relation"] in kinds) else "other"
                 self.assertIn(words, v3.report(three, answers(three, choose), "test"))
 
+    def test_round3_reports_come_from_the_stored_answers(self):
+        tasks = check.load("one_way_v3_tasks.jsonl")
+        for name, model in (("qwen3-4b", "qwen3:4b-instruct-2507-q4_K_M"), ("ministral-3-8b", "ministral-3:8b")):
+            with self.subTest(name):
+                got = {r["id"]: r["answer"] for r in check.load(f"answers/v3-{name}.jsonl")}
+                self.assertEqual(v3.report(tasks, got, model),
+                                 (FOLDER / "reports" / f"v3-{name}.md").read_text(encoding="utf-8"))
+
+    def test_counts_by_option_position(self):
+        """README の、選択肢の位置ごとの表"""
+        tasks = check.load("one_way_v3_tasks.jsonl")
+        table = {"qwen3-4b": {"opposite": (5, 13, 10), "sibling": (14, 16, 16), "unrelated": (1, 3, 15)},
+                 "ministral-3-8b": {"opposite": (12, 13, 7), "sibling": (16, 16, 13), "unrelated": (13, 10, 9)}}
+        for name, rows in table.items():
+            got = {r["id"]: v3.read_letter(r["answer"]) for r in check.load(f"answers/v3-{name}.jsonl")}
+            for relation, counts in rows.items():
+                with self.subTest(f"{name} {relation}"):
+                    asked = [t for t in tasks if t["rule"] == t["fact"] == "not" and t["relation"] == relation]
+                    self.assertEqual(counts, tuple(sum(got[t["id"]] == k and t["roles"][k] == "fires" for t in asked)
+                                                   for k in "ABC"))
+
 
 if __name__ == "__main__":
     unittest.main()

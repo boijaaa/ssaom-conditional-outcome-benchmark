@@ -52,9 +52,21 @@ hoho論理学は、「PならQ」を一方通行でなく、イコールとし�
 | 仲間の言葉 | 赤い / 青い | **46/48** | 0/48 | **45/48** | 0/48 |
 | 関係ない言葉 | 暗い / きれい | 19/48 | 5/48 | 32/48 | 4/48 |
 
+**「関係ない言葉」で言えるのは Ministral だけ。** 返事の生データを選択肢の位置で分けると、Qwen の19問のうち15問は、「当てはまる」が C にある問題だった。A か B にあるときは 4/32 しかない。Qwen のこの数字は、ほとんどが C に寄る癖と見られる。反対語と仲間の言葉は、どちらのモデルでも、どの位置でも崩れている。
+
+両方否定のとき「当てはまる」と答えた数を、それが書かれた選択肢ごとに分けたもの(各16問):
+
+| 言葉の関係 | Qwen A | Qwen B | Qwen C | Ministral A | Ministral B | Ministral C |
+|---|---:|---:|---:|---:|---:|---:|
+| 反対語 | 5 | 13 | 10 | 12 | 13 | 7 |
+| 仲間の言葉 | 14 | 16 | 16 | 16 | 16 | 13 |
+| 関係ない言葉 | 1 | 3 | **15** | 13 | 10 | 9 |
+
+両方肯定では、反対語と仲間の言葉は、どの位置でも 0 か 1。この表は、結果を見てから作った。
+
 - **「ない」が2つあるだけでは崩れない。** 2回目で、2つ目の not を関係ない文に置くと、間違いは 0/24 と 1/24 だった。
 - **not という単語が同じだから、でもない。** 2回目で、事実のほうを "it is false that ..." に変えても、20/24 と 17/24 が間違えた。
-- **「とりあえず『起きる』と答える」だけでもない。** 3回目には、結果が「ベルは静かなまま」のルールも半分入れた。反対語、仲間の言葉、関係ない言葉のどれでも、そのルールで崩れた。
+- **「とりあえず『起きる』と答える」だけでもない。** 3回目には、結果が「ベルは静かなまま」のルールも半分入れた。反対語でも仲間の言葉でも、そのルールで崩れた。
 - **「どちらもありうる」を避けているだけでもない。** 両方肯定で関係ない言葉のときは、Qwen が 39/48、Ministral が 40/48 でこれを選んでいる。
 
 ## 3回の実験
@@ -70,11 +82,11 @@ hoho論理学は、「PならQ」を一方通行でなく、イコールとし�
 ## まだ言えないこと
 
 - 小さいモデル2つ(どちらも圧縮版)と、英語の1つの型でしか試していない。
-- 関係ない言葉では、否定が0個、1個、2個と増えるにつれて、間違いが 9/96、25/96、51/96 と増えた(2モデルの合計)。ここは「否定が揃ったから」だけでは説明できない。結果を見てから計算したもの。
+- 関係ない言葉では、Ministral の間違いが、否定0個で 4/48、1個で 18/48、2個で 32/48 と増えた。ここは「否定が揃ったから」だけでは説明できない。結果を見てから計算したもの。
 - 反対語では、「起きる」のルールで 36/48、「そのまま」のルールで 24/48 が間違えた(2モデルの合計)。「起きる」に寄る癖も少し混ざっている。
 - 「否定が入ると矢印がイコールに化ける」という元の案は試せなかった。否定がなくても、ほぼイコールで読まれていたため。ルールのあとに「同じことは、ほかの理由でも起きる」と書いても、「どちらもありうる」と答えたのは 1/24 と 2/24 だった。
 - 問題文を人が確認していない。人間が同じ問題でどう間違えるかも調べていない。
-- モデルの返事の生データは入っていない。[reports](reports) は、作者の手元で出たレポート。
+- 選択肢の位置への寄りは、3回目でしか確かめていない。モデルの返事の生データは、3回目の分だけ [answers](answers) に入っている。[reports](reports) は、作者の手元で出たレポート。Qwen の3回目のレポートには「関係ない言葉でも崩れた」と出ているが、上のとおり、位置への寄りを考えに入れていない判定。
 
 ## 近い研究
 
@@ -155,9 +167,21 @@ Times the model said the rule applies (round 3; this is correct only for "same w
 | same category | red / blue | **46/48** | 0/48 | **45/48** | 0/48 |
 | unrelated | dark / spotless | 19/48 | 5/48 | 32/48 | 4/48 |
 
+**For unrelated words, the finding holds only for Ministral.** Splitting the raw responses by option position shows that 15 of Qwen's 19 cases had "the rule applies" as option C. When it was A or B, the count was only 4/32. Most of that Qwen number therefore looks like a lean toward C. For opposites and same-category words, both models made the error in every position.
+
+Times the rule was said to apply when both were negated, by the option it was written as (16 questions each):
+
+| Relation between the words | Qwen A | Qwen B | Qwen C | Ministral A | Ministral B | Ministral C |
+|---|---:|---:|---:|---:|---:|---:|
+| opposite | 5 | 13 | 10 | 12 | 13 | 7 |
+| same category | 14 | 16 | 16 | 16 | 16 | 13 |
+| unrelated | 1 | 3 | **15** | 13 | 10 | 9 |
+
+With both affirmative, opposites and same-category words gave 0 or 1 in every position. This table was made after seeing the results.
+
 - **Having two "not"s is not enough.** In round 2, moving the second "not" to an unrelated sentence left 0/24 and 1/24 errors.
 - **It is not the repeated word "not".** In round 2, stating the fact as "it is false that ..." still gave 20/24 and 17/24 errors.
-- **It is not only a habit of answering that something happens.** Half of the matched-polarity questions in round 3 use rules whose result is "the bell stays silent". The errors appeared with those rules too, for opposite, same-category and unrelated words.
+- **It is not only a habit of answering that something happens.** Half of the matched-polarity questions in round 3 use rules whose result is "the bell stays silent". The errors appeared with those rules too, for opposites and for same-category words.
 - **The models do not simply avoid "either one is possible".** With unrelated words and no negation, Qwen chose it 39/48 times and Ministral 40/48.
 
 ## The three rounds
@@ -173,11 +197,11 @@ No theme is shared between rounds. The "both negated" effect was noticed after s
 ## Not established
 
 - Two small quantized models and one English template.
-- With unrelated words, errors rose with the number of negations: 9/96 with none, 25/96 with one, 51/96 with two (both models together). Matching negation alone does not explain this. Computed after seeing the results.
+- With unrelated words, Ministral's errors rose with the number of negations: 4/48 with none, 18/48 with one, 32/48 with two. Matching negation alone does not explain this. Computed after seeing the results.
 - With opposites, errors were 36/48 for "something happens" rules and 24/48 for "stays as it is" rules (both models together), so a lean toward "something happens" is part of that number.
 - The starting idea, that negation turns the arrow into an equals sign, could not be tested, because rules without any negation were already read that way. Adding "The same thing can also happen for other reasons." raised "either one is possible" to only 1/24 and 2/24.
 - No person has reviewed the wording, and human errors on these questions have not been measured.
-- Raw model responses are not included. The [reports](reports) (in Japanese) are as produced by the author's local runs.
+- The lean toward an option position has been checked only in round 3. Raw model responses are included for round 3 only, in [answers](answers). The [reports](reports) (in Japanese) are as produced by the author's local runs. Qwen's round 3 report says that unrelated words broke too. As shown above, that verdict does not take the position lean into account.
 
 ## Related work
 
