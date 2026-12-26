@@ -62,7 +62,16 @@ hoho論理学は、「PならQ」を一方通行でなく、イコールとし�
 | 仲間の言葉 | 14 | 16 | 16 | 16 | 16 | 13 |
 | 関係ない言葉 | 1 | 3 | **15** | 13 | 10 | 9 |
 
-両方肯定では、反対語と仲間の言葉は、どの位置でも 0 か 1。この表は、結果を見てから作った。
+両方肯定では、反対語と仲間の言葉は、どの位置でも 0 か 1。
+
+2回目も同じように分けた。「起きる」と間違えた数(各8問):
+
+| 形 | Qwen A | Qwen B | Qwen C | Ministral A | Ministral B | Ministral C |
+|---|---:|---:|---:|---:|---:|---:|
+| 両方に not | 6 | 5 | 8 | 8 | 5 | 6 |
+| ルールに not、事実は「〜は誤り」 | 6 | 6 | 8 | 7 | 5 | 5 |
+
+どちらの形も、どの位置でも半分を超えている。否定なし、片方だけ not、関係ない文に not では、どの位置でも 0 か 1。事実だけ「〜は誤り」では、Qwen は全部 0、Ministral は A と B が 2、C が 0。つまり、2回目の「両方が否定だと崩れる」は、位置の癖では説明できない。この2つの表は、結果を見てから作った。
 
 - **「ない」が2つあるだけでは崩れない。** 2回目で、2つ目の not を関係ない文に置くと、間違いは 0/24 と 1/24 だった。
 - **not という単語が同じだから、でもない。** 2回目で、事実のほうを "it is false that ..." に変えても、20/24 と 17/24 が間違えた。
@@ -86,7 +95,8 @@ hoho論理学は、「PならQ」を一方通行でなく、イコールとし�
 - 反対語では、「起きる」のルールで 36/48、「そのまま」のルールで 24/48 が間違えた(2モデルの合計)。「起きる」に寄る癖も少し混ざっている。
 - 「否定が入ると矢印がイコールに化ける」という元の案は試せなかった。否定がなくても、ほぼイコールで読まれていたため。ルールのあとに「同じことは、ほかの理由でも起きる」と書いても、「どちらもありうる」と答えたのは 1/24 と 2/24 だった。
 - 問題文を人が確認していない。人間が同じ問題でどう間違えるかも調べていない。
-- 選択肢の位置への寄りは、3回目でしか確かめていない。モデルの返事の生データは、3回目の分だけ [answers](answers) に入っている。[reports](reports) は、作者の手元で出たレポート。Qwen の3回目のレポートには「関係ない言葉でも崩れた」と出ているが、上のとおり、位置への寄りを考えに入れていない判定。
+- 試し版は、1つの位置に2〜3問しかないので、選択肢の位置への寄りは判断できない。
+- モデルの返事の生データは、3回分すべて [answers](answers) に入っている。[reports](reports) は作者の手元で出たレポートで、生データから同じものを作り直せる。Qwen の3回目のレポートには「関係ない言葉でも崩れた」と出ているが、上のとおり、位置への寄りを考えに入れていない判定。
 
 ## 近い研究
 
@@ -177,7 +187,16 @@ Times the rule was said to apply when both were negated, by the option it was wr
 | same category | 14 | 16 | 16 | 16 | 16 | 13 |
 | unrelated | 1 | 3 | **15** | 13 | 10 | 9 |
 
-With both affirmative, opposites and same-category words gave 0 or 1 in every position. This table was made after seeing the results.
+With both affirmative, opposites and same-category words gave 0 or 1 in every position.
+
+Round 2 split the same way. Times the models wrongly answered that the result happens (8 questions each):
+
+| Form | Qwen A | Qwen B | Qwen C | Ministral A | Ministral B | Ministral C |
+|---|---:|---:|---:|---:|---:|---:|
+| "not" in both | 6 | 5 | 8 | 8 | 5 | 6 |
+| "not" in the rule, "it is false that ..." in the fact | 6 | 6 | 8 | 7 | 5 | 5 |
+
+Both forms are above half in every position. With no negation, "not" on one side only, or the second "not" in an unrelated sentence, every position gave 0 or 1. With "it is false that ..." in the fact only, Qwen gave 0 throughout and Ministral gave 2, 2 and 0. The round 2 result, that negation on both sides breaks the models, is therefore not explained by a lean toward an option position. Both tables were made after seeing the results.
 
 - **Having two "not"s is not enough.** In round 2, moving the second "not" to an unrelated sentence left 0/24 and 1/24 errors.
 - **It is not the repeated word "not".** In round 2, stating the fact as "it is false that ..." still gave 20/24 and 17/24 errors.
@@ -201,7 +220,8 @@ No theme is shared between rounds. The "both negated" effect was noticed after s
 - With opposites, errors were 36/48 for "something happens" rules and 24/48 for "stays as it is" rules (both models together), so a lean toward "something happens" is part of that number.
 - The starting idea, that negation turns the arrow into an equals sign, could not be tested, because rules without any negation were already read that way. Adding "The same thing can also happen for other reasons." raised "either one is possible" to only 1/24 and 2/24.
 - No person has reviewed the wording, and human errors on these questions have not been measured.
-- The lean toward an option position has been checked only in round 3. Raw model responses are included for round 3 only, in [answers](answers). The [reports](reports) (in Japanese) are as produced by the author's local runs. Qwen's round 3 report says that unrelated words broke too. As shown above, that verdict does not take the position lean into account.
+- The pilot has only 2 or 3 questions per option position, too few to judge a lean there.
+- Raw model responses for all three rounds are in [answers](answers). The [reports](reports) (in Japanese) are as produced by the author's local runs and can be rebuilt from the raw responses. Qwen's round 3 report says that unrelated words broke too. As shown above, that verdict does not take the position lean into account.
 
 ## Related work
 
