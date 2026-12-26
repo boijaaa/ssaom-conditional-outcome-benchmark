@@ -35,6 +35,12 @@ These are related prompt variants and repeated anchors, not 4,148 independent re
 
 See [configuration map and scoring guide](BENCHMARK.md) for the exact local paths, evaluation conventions and assisted arms.
 
+> **Before reading the scores: some fields can be answered without understanding the passage.**
+> - **`invariant`, all nine configurations (4,148/4,148 rows):** picking the option that shares more words with the passage is always correct.
+> - **`outcome`, `default` through `syntax_v055` (2,500/2,500 rows):** finding the current case's sentence in the rules and copying the outcome written after it is always correct.
+>
+> A high score on these does not show understanding. To compare models, use `outcome` in `generalization_v056` through `dissociation_v059` (1,648 rows, where that sentence never appears in the rules) or the separate [echo-free](extensions/echo-free/README.md) set. In `dissociation_v059`, keep the arms that supply hints separate. Other shortcuts have not been ruled out.
+
 ## Quick start
 
 Python 3.10 or later. Run from the repository root.
