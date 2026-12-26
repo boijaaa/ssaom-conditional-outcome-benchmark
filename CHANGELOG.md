@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Link the one-way, on-paper, two-maps and negation-trace extensions from both READMEs, and turn the extension paths in the Japanese README into links. No data, scores or version number changed.
 - Add the separate two-maps extension (`extensions/two-maps`): 168 questions with two notes that may conflict, a runner, reports and raw responses for two models. Neither model averaged the two notes; both usually kept one and dropped the other. The nine frozen configurations, 14 archived reports and version number are unchanged.
 - Add the separate on-paper extension (`extensions/on-paper`): one-way round 2 questions answered four ways (288 questions), with a runner, reports and raw responses for two models. It tests trait 5 of the one-way checklist, now marked absent in both models. Update the one-way page accordingly; the checklist is unchanged.
 - Add a second run of one-way round 2 for both models (`v2-rerun-*`). 10 and 4 of 528 answers changed; the verdicts did not.

@@ -469,7 +469,7 @@ SALIENCE.mdに手順と限界を記載。前版の実測結果は results/v057 �
 - Ministral 3 8Bは、ふつうのルールでは384問全問正解。否定文では先に書いたルールに偏った（+0.22）。
 - 感情的な文の影響は、以前の12題材では見られたが、新しい12題材では平均でほぼ0だった。
 
-調べたのは特定の2つの版と、英語の1つの型だけ。表と限界は extensions/rule-pull/README.md（英語）、元のレポートは extensions/rule-pull/reports（日本語）にある。
+調べたのは特定の2つの版と、英語の1つの型だけ。表と限界は [extensions/rule-pull](extensions/rule-pull/README.md)（英語）、元のレポートは [extensions/rule-pull/reports](extensions/rule-pull/reports)（日本語）にある。
 
 ## T. 追加実験: おうむ返しでは解けない問題（echo-free。v1.0.0の9種類とは別枠）
 
@@ -481,4 +481,17 @@ SALIENCE.mdに手順と限界を記載。前版の実測結果は results/v057 �
 - ルールをふつうの「not」で書くと、結果の正解が下がった。Qwen3 4Bは82/96から66/96、Ministral 3 8Bは84/96から75/96。
 - ただし「決めた数以上か」の題材は2モデルには易しすぎ、「どちらが先か」はnotがなくても難しい。人が解いた正答率はまだ調べていない。
 
-表と限界は extensions/echo-free/README.md（英語）、レポートは extensions/echo-free/reports（日本語）、モデルの返事の生データは extensions/echo-free/answers にある。
+表と限界は [extensions/echo-free](extensions/echo-free/README.md)（英語）、レポートは [extensions/echo-free/reports](extensions/echo-free/reports)（日本語）、モデルの返事の生データは [extensions/echo-free/answers](extensions/echo-free/answers) にある。
+
+## U. 追加実験: 否定と、一方通行のルール（v1.0.0の9種類とは別枠）
+
+同じ2つのモデルで調べた、小さめの実験4つ（negation-traceはQwen3 4Bだけ）。限界はそれぞれのページに書いてある。
+
+| 実験 | 調べたこと | 結果 |
+|---|---|---|
+| [one-way](extensions/one-way/README.md) | 「PならQ」をイコールとして読むか。否定が入るとどうなるか | ルールも事実も否定だと、「赤くない」と「青くない」のように言葉が違っても「当てはまる」と答える。46/48と45/48（否定なしでは0/48） |
+| [on-paper](extensions/on-paper/README.md) | 前提を番号つきで書き出させると直るか | 崩れは消える（どちらも18/24 → 0/24）。正解までは届かない（5/24と0/24） |
+| [two-maps](extensions/two-maps/README.md) | 合わない2つのメモを前にすると、平均するか | 平均しない（どちらも0/24）。片方を捨てて、何も言わずに答える（19/24と21/24） |
+| [negation-trace](extensions/negation-trace/README.md) | 否定のルールの間違いは、Qwen3 4Bの中のどこから来るか | 場所は分からなかった。弱い手がかりは1つあったが、echo-freeでは再現しなかった |
+
+数は、Qwen3 4B、Ministral 3 8Bの順。one-way、on-paper、two-mapsのページは日本語と英語、negation-traceは英語。

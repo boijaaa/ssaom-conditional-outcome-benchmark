@@ -67,6 +67,19 @@ A separate 384-question follow-up, outside the nine frozen configurations and th
 
 A reworked version of the default 100 questions, outside the nine frozen configurations and their counts. In the default set, 46 prompts state a change and forbid it in the same sentence, and every current case repeats a rule condition word for word, so copying alone solves all 100. The 192 new questions (48 themes) remove both problems. In a re-run of the default 100, every invariant error fell in those 46 prompts; on the new set both models answered `invariant` correctly in 192/192. Rules with an ordinary "not" lowered outcome accuracy from 82 to 66 of 96 (Qwen3 4B) and from 84 to 75 of 96 (Ministral 3 8B). Raw responses are included. See [extensions/echo-free](extensions/echo-free/README.md).
 
+## Extensions: negation and one-way rules
+
+Four smaller follow-ups on the same two models (negation-trace uses Qwen3 4B only), outside the nine frozen configurations and their counts. Each page lists its limits.
+
+| Extension | Question | Result |
+|---|---|---|
+| [one-way](extensions/one-way/README.md) | Is "if P then Q" read as an equals sign, and what does negation change? | With negation in both the rule and the fact, the models say the rule applies even when the words differ ("not red" / "not blue"): 46/48 and 45/48, against 0/48 without negation. |
+| [on-paper](extensions/on-paper/README.md) | Does writing out numbered premises repair this? | The error disappears (18/24 → 0/24 in both), but the correct answer is reached only 5/24 and 0/24 times. |
+| [two-maps](extensions/two-maps/README.md) | Given two notes that cannot both be true, do the models average them? | No (0/24 in both). They usually keep one note and drop the other without saying so (19/24 and 21/24). |
+| [negation-trace](extensions/negation-trace/README.md) | Where inside Qwen3 4B do negated rules go wrong? | Not located. One weak lead did not reproduce on echo-free. |
+
+Counts are given as Qwen3 4B, then Ministral 3 8B.
+
 ## Limitations and intended use
 
 - Public, synthetic English tasks with correlated families and variants; unsuitable as secret held-out test data.
