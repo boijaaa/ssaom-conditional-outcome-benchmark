@@ -65,7 +65,7 @@ The rule is "if the lantern is not red, the bell rings" and the current case is 
 | opposites (dark / lit) | 1/48 → 32/48 | 2/48 → 28/48 |
 | unrelated (dark / spotless) | 4/48 → 32/48 | 5/48 → 19/48 |
 
-The unrelated row holds only for Ministral. In 15 of Qwen's 19 cases "the rule applies" was option C; when it was A or B, the count was 4/32. This looks like a lean toward C. The other two rows broke in every position.
+The unrelated row holds only for Ministral. In 15 of Qwen's 19 cases "the rule applies" was option C; when it was A or B, the count was 4/32. This looks like a lean toward C. The same-category row broke more than half the time in every position. The opposite row had errors in every position, but Qwen with option A (5/16) and Ministral with option C (7/16) stayed below half.
 
 Placing the second "not" in an unrelated sentence caused almost no errors. Whether the effect remains without a rule, or in larger models, has not been tested.
 
