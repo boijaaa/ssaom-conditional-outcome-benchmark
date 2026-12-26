@@ -13,6 +13,7 @@ An *edge* here is a place where a model's answer breaks although only the wordin
 | 1 | Writing a rule as a negation lowers accuracy | Ministral 3 8B, Qwen3 4B | Same direction in three question sets |
 | 2 | When a negated rule is misread, the two models lean different ways | Ministral 3 8B, Qwen3 4B | One question set |
 | 3 | Leaving out "if" lowers accuracy | Mainly Ministral 3 8B | **Shrank on new topics.** Do not start here |
+| 4 | When both the rule and the fact are negated, the rule is said to apply even if the words differ | Ministral 3 8B, Qwen3 4B | Opposites: same direction in three rounds with different themes. Other words: one round |
 
 ### 1. Negated rules
 
@@ -53,6 +54,18 @@ In rule-pull, Qwen3 4B leaned toward the rule written as the exception (+0.42 wi
 | `generalization_v056` (new topics) | 45/50 → 48/50 | 41/50 → 46/50 |
 
 Ministral's 29-question gain became 3 on new topics. The original topics are the `default` 100 questions, which have known flaws (see [echo-free](extensions/echo-free/README.md)). The edge is listed so that nobody spends time locating an effect that may belong to the first 50 questions.
+
+### 4. Negation on both sides
+
+The rule is "if the lantern is not red, the bell rings" and the current case is "the lantern is not blue". It may still be red, so nothing follows, yet the models answer that the bell rings. Times the rule was said to apply when that does not follow (round 3 of [one-way](extensions/one-way/README.md)):
+
+| Words in the rule and the fact | Ministral 3 8B, both affirmative → both negated | Qwen3 4B, both affirmative → both negated |
+|---|---:|---:|
+| same category (red / blue) | 0/48 → 45/48 | 0/48 → 46/48 |
+| opposites (dark / lit) | 1/48 → 32/48 | 2/48 → 28/48 |
+| unrelated (dark / spotless) | 4/48 → 32/48 | 5/48 → 19/48 |
+
+Placing the second "not" in an unrelated sentence caused almost no errors. Whether the effect remains without a rule, or in larger models, has not been tested.
 
 ## Questions to answer
 
@@ -120,7 +133,7 @@ Compare base and instruction-tuned versions of the same model. Base models may n
 - **Search on one set, confirm on another.** For example, search on `interaction_v057` and confirm on echo-free. Always report the plain or direct prompts too, to show that nothing else broke.
 - **Avoid the `default` set for this.** Copying a sentence is enough to solve its outcome question. See [echo-free](extensions/echo-free/README.md).
 - **Ask each question twice, with the contents of A and B swapped.** Otherwise a lean toward one option can look like a reading error. See edge 1.
-- **Send only `prompt` to the model.** The answers are in `gold_answers` (`gold` in echo-free and rule-pull).
+- **Send only `prompt` to the model.** The answers are in `gold_answers` (`gold` in echo-free, rule-pull and one-way).
 - **Families are related.** `interaction_v057` has 12 parent families, not 384 independent problems.
 - **No person has reviewed the wording**, and human accuracy is unknown.
 
@@ -129,6 +142,7 @@ Compare base and instruction-tuned versions of the same model. Base models may n
 | `interaction_v057` | `examples/interaction-test-384/tasks_test.jsonl` | `baseline_task_id`, `normal_truth`, `rule_order` and `syntax_cell`; compare `scope` (192 pairs) |
 | echo-free | `extensions/echo-free/echofree_tasks.jsonl` | `theme` and `applies`; compare `form` (96 pairs) |
 | rule-pull | `extensions/rule-pull/pull_tasks.jsonl` | `family`, `high_act`, `exc`, `order`, `loud_letter` and `level`; compare `scope` (384 pairs) |
+| one-way (round 3) | `extensions/one-way/one_way_v3_tasks.jsonl` | `theme`, `then` and `relation`; compare `rule` and `fact` both `not` with both `plain` (192 pairs) |
 
 The v0.5.7 runs used Ollama `ministral-3:8b` (digest `1922accd5827`) and `qwen3:4b-instruct-2507-q4_K_M` (digest `0edcdef34593`), both quantized. Check that an edge also appears in the build you use before looking for its location.
 

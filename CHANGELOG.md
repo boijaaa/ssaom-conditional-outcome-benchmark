@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Add three rounds of questions to the one-way extension (`extensions/one-way`, 64 + 528 + 576), with runners, a generator, a checker, tests and six author-supplied reports for two models. Both models said a negated rule applied to a negated fact about a different word. Traits 1 and 2 of the checklist are marked present; 3–5 are untested. Add this as edge 4 in `OPEN_EDGES.md`. The nine frozen configurations, 14 archived reports and version number are unchanged.
 - Add the separate one-way extension page (`extensions/one-way`): a checklist for "hoho logic", fixed before the next run, and pilot counts for two models. The nine frozen configurations, 14 archived reports and version number are unchanged.
 - Add the separate negation-trace extension (`extensions/negation-trace`): two Colab notebooks used for the first tests of proposals A and B, and their printed results. The nine frozen configurations, 14 archived reports and version number are unchanged.
 - Add `OPEN_EDGES.md` and `OPEN_EDGES.ja.md`: wording effects found so far, including one that shrank on new topics, and untested research questions for people who can inspect weights. Link them from the READMEs. No data, scores or version number changed.

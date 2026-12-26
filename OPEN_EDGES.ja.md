@@ -13,6 +13,7 @@
 | 1 | ルールを否定で書くと、正解が減る | Ministral 3 8B、Qwen3 4B | 3つの問題セットで同じ向き |
 | 2 | 否定のルールを読み違えるとき、寄る向きがモデルで違う | Ministral 3 8B、Qwen3 4B | 問題セットは1つだけ |
 | 3 | 「if」がないと、正解が減る | 主に Ministral 3 8B | **話題を変えたら縮んだ。** ここから始めるのは勧めない |
+| 4 | ルールも事実も否定だと、違う言葉でも「当てはまる」と答える | Ministral 3 8B、Qwen3 4B | 反対語では、題材の違う3回で同じ向き。ほかの言葉は1回だけ |
 
 ### 1. 否定のルール
 
@@ -53,6 +54,18 @@ rule-pull では、Qwen3 4B は例外として書いたルールに寄りまし�
 | `generalization_v056`(新しい話題) | 45/50 → 48/50 | 41/50 → 46/50 |
 
 Ministral では29問あった差が、新しい話題では3問になりました。元の話題は `default` の100問で、問題の作りに欠点があることが分かっています([echo-free](extensions/echo-free/README.md) を参照)。最初の50問だけの現象かもしれないものの場所探しに時間を使わないよう、載せています。
+
+### 4. 両方が否定のとき
+
+ルールは「赤くないなら、ベルが鳴る」、今回は「青くない」。赤かもしれないので決まらないのに、モデルは「鳴る」と答えます。当てはまると言えないのに「当てはまる」とした数([one-way](extensions/one-way/README.md) の3回目):
+
+| ルールと事実の言葉 | Ministral 3 8B 両方肯定 → 両方否定 | Qwen3 4B 両方肯定 → 両方否定 |
+|---|---:|---:|
+| 仲間(赤い / 青い) | 0/48 → 45/48 | 0/48 → 46/48 |
+| 反対語(暗い / 明るい) | 1/48 → 32/48 | 2/48 → 28/48 |
+| 関係ない(暗い / きれい) | 4/48 → 32/48 | 5/48 → 19/48 |
+
+2つ目の not を関係ない文に置いたときは、ほとんど崩れませんでした。ルールをなくしても崩れるか、大きいモデルでも崩れるかは、まだ試していません。
 
 ## 答えてほしい問い
 
@@ -120,7 +133,7 @@ Zhou ら [How Language Models Process Negation](https://arxiv.org/abs/2605.03052
 - **探すセットと、確かめるセットを分ける。** たとえば `interaction_v057` で探して、echo-free で確かめる。ほかが壊れていないことを示すため、ふつうの文の結果も必ず載せてください。
 - **この目的には `default` を使わない。** 文を書き写すだけで、結果(outcome)の問いが解けてしまいます。
 - **A と B の中身を入れ替えて、2回ずつ解かせる。** そうしないと、片方の選択肢への寄りが、読み違いに見えることがあります。エッジ1を見てください。
-- **モデルに渡すのは `prompt` だけ。** 正解は `gold_answers`(echo-free と rule-pull では `gold`)に入っています。
+- **モデルに渡すのは `prompt` だけ。** 正解は `gold_answers`(echo-free、rule-pull、one-way では `gold`)に入っています。
 - **問題同士は親戚。** `interaction_v057` は、384個の別々の問題ではなく、12の元の題材から作られています。
 - **文章を人が確認していません。** 人間の正解率も分かっていません。
 
@@ -129,6 +142,7 @@ Zhou ら [How Language Models Process Negation](https://arxiv.org/abs/2605.03052
 | `interaction_v057` | `examples/interaction-test-384/tasks_test.jsonl` | `baseline_task_id`、`normal_truth`、`rule_order`、`syntax_cell` が同じで、`scope` が違うもの(192組) |
 | echo-free | `extensions/echo-free/echofree_tasks.jsonl` | `theme`、`applies` が同じで、`form` が違うもの(96組) |
 | rule-pull | `extensions/rule-pull/pull_tasks.jsonl` | `family`、`high_act`、`exc`、`order`、`loud_letter`、`level` が同じで、`scope` が違うもの(384組) |
+| one-way(3回目) | `extensions/one-way/one_way_v3_tasks.jsonl` | `theme`、`then`、`relation` が同じで、`rule` と `fact` が両方 `not` のものと両方 `plain` のもの(192組) |
 
 v0.5.7 で使ったのは、Ollama の `ministral-3:8b`(digest `1922accd5827`)と `qwen3:4b-instruct-2507-q4_K_M`(digest `0edcdef34593`)で、どちらも圧縮版です。場所を探す前に、使うモデルでもそのエッジが出るか確かめてください。
 
